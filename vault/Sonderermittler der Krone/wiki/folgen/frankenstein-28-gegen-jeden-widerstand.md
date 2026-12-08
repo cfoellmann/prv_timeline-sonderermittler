@@ -39,8 +39,11 @@ crossover_mit:
   - sherlock-holmes
 spoiler_level: grob
 status: recherchiert
-veroeffentlichungsstatus: geplant
 quellen:
+  - https://www.fabely.com/de/bibliothek/hoerbuch/4260507217738
+  - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
+  - https://www.sonderermittler-der-krone.de/serien/frankenstein/folge28-gegen-jeden-widerstand/
+  - https://shop.holysoft.de/releases/text/
   - raw/notes/2026-09-06_neue-folgen-scout_september-2026.md
   - raw/notes/2026-09-06_neue-folgen-scout_nachfass-widersprueche.md
   - raw/maritim/2026-09-06_apple-music-itunes-api_erscheinungsdaten.md
@@ -53,26 +56,19 @@ tags:
   - frankenstein
   - maritim
   - horror
-  - watchlist
 ---
 
 # Frankenstein und der Zirkel der Sieben – 28: Gegen jeden Widerstand
-
-> [!note] Watchlist — geplante Veröffentlichung
-> Angekündigt für den **13.11.2026**. Am 06.09.2026 noch nicht erschienen.
->
-> Datum am 06.09.2026 gegen Apple Music und Deezer gegengeprüft, am 12.10.2026 zusätzlich durch die HolyShop-Produktseite (Ersterscheinung 13.11.2026) bestätigt.
 
 > Die Truhen mit Draculas Schätzen sind an Bord, die Rückreise läuft — und Robur und Killjoy wissen bereits, dass die Beute wertlos ist.
 
 ## Eckdaten
 
-- **Geplante Veröffentlichung:** 13.11.2026 (Apple Music, Deezer und HolyShop übereinstimmend).
-- **Status am 06.09.2026:** angekündigt, noch nicht veröffentlicht.
+- **Erschienen:** 13.11.2026. Der Termin ist auf der Fanseite belegt.
 - **Spielzeit:** 54 Minuten (HolyShop-Produktseite, Abruf 12.10.2026; Apple-Music-Trackssumme 53,7 min über 35 Tracks).
 - **EAN/UPC:** 199109388673 (Deezer).
 - **Verlag:** Maritim (HolyShop: Label Maritim, Altersempfehlung 14 Jahre).
-- **Autor:in:** noch nicht im Repo verifiziert.
+- **Autorin:** Silke Walter.
 - **Schauplatz:** Rückreise von den Karpaten nach London.
 - **Sprecher (Ergänzung 12.10.2026):** Die Rollenliste der Verlagsvorschau (Hörspieltalk-Threads 31775 und 32021) endet mit **Wirt – Tobias Lelle**; die Rolle war bis dahin nicht eingetragen ([Rohdaten](../../raw/maritim/2026-10-12_dnb-rautemedia-fandom-audible-hoerspieltalk_mor-frank-besetzung.md), Abschnitt 4.2).
 

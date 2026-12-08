@@ -22,7 +22,7 @@ tags:
 - **Zentrale Serie:** [[wiki/serien/oscar-wilde-und-mycroft-holmes|Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone]].
 - **Zentrales Konzept:** [[wiki/konzepte/zirkel-der-sieben|Zirkel der Sieben]].
 - **Setting:** spätviktorianisches/edwardianisches London und drumherum, ca. 1895–1905.
-- **Stand der Recherche:** 2026-10-12, **13 eigenständige Serien + 2 Re-Release-Linien**, **325 offizielle Folgen** kumuliert (303 Hauptlinien + 22 Re-Release) plus **6 Vormerkungen** auf der Watchlist.
+- **Stand der Recherche:** 2026-12-08, **13 eigenständige Serien + 2 Re-Release-Linien**, **334 Veröffentlichungen** kumuliert (312 Hauptlinien + 22 Re-Releases) plus **6 Vormerkungen** auf der Watchlist.
 
 ## Hör-Reihenfolge
 
@@ -34,34 +34,34 @@ Sortiert nach Erstveröffentlichung. Eine Markdown-Tabelle pro Serie wird in den
 
 | Jahr | Serie | Verlag | Genre | Folgen* | Re-Release | Wiki |
 |---|---|---|---|---|---|---|
-| 2015 | Jules Verne – Die neuen Abenteuer des Phileas Fogg | Maritim | Abenteuer/Fantasy | 52 + 1 geplant |   | [[wiki/serien/phileas-fogg]] |
-| 2016 | Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone | Maritim | Krimi | 59 + 1 geplant |   | [[wiki/serien/oscar-wilde-und-mycroft-holmes]] |
+| 2015 | Jules Verne – Die neuen Abenteuer des Phileas Fogg | Maritim | Abenteuer/Fantasy | 53 + 1 geplant |   | [[wiki/serien/phileas-fogg]] |
+| 2016 | Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone | Maritim | Krimi | 60 + 1 geplant |   | [[wiki/serien/oscar-wilde-und-mycroft-holmes]] |
 | 2018 | Edgar Allan Poe & Auguste Dupin | Maritim | Krimi | 36 | + 12 (2020) | [[wiki/serien/poe-und-dupin]] |
-| 2019 | Irene Adler – Sonderermittlerin der Krone | Maritim | Krimi | 36 (`0`–`35`) + 1 geplant |   | [[wiki/serien/irene-adler]] |
-| 2020 | Moriarty – Zwischen Genie und Verbrechen | Maritim | Krimi | 28 (`0`–`27`) |   | [[wiki/serien/moriarty]] |
+| 2019 | Irene Adler – Sonderermittlerin der Krone | Maritim | Krimi | 37 (`0`–`36`) |   | [[wiki/serien/irene-adler]] |
+| 2020 | Moriarty – Zwischen Genie und Verbrechen | Maritim | Krimi | 29 (`0`–`28`) + 1 geplant |   | [[wiki/serien/moriarty]] |
 | 2020 | Dracula und der Zirkel der Sieben | Maritim | Horror | 16 (abgeschlossen) |   | [[wiki/serien/dracula]] |
-| 2020 | Frankenstein und der Zirkel der Sieben | Maritim | Horror | 27 + 1 geplant |   | [[wiki/serien/frankenstein]] |
-| 2022 | Sherlock Holmes – Sonderermittler der Krone | Maritim | Krimi | 23 + 1 geplant | + 10 (2024–25) | [[wiki/serien/sherlock-holmes]] |
+| 2020 | Frankenstein und der Zirkel der Sieben | Maritim | Horror | 28 + 1 geplant |   | [[wiki/serien/frankenstein]] |
+| 2022 | Sherlock Holmes – Sonderermittler der Krone | Maritim | Krimi | 24 + 1 geplant | + 10 (2024–25) | [[wiki/serien/sherlock-holmes]] |
 | 2024 | Oscar Wilde & Irene Adler – Sonderermittler der Krone | Blitz | Krimi | 4 (abgeschlossen) |   | [[wiki/serien/oscar-wilde-und-irene-adler]] |
-| 2024 | Tesla | Blitz | Krimi | 9 |   | [[wiki/serien/tesla]] |
+| 2024 | Tesla | Blitz | Krimi | 10 |   | [[wiki/serien/tesla]] |
 | 2025 | Oscar Wilde & Edgar Allan Poe | Blitz | Krimi | 4 (abgeschlossen) |   | [[wiki/serien/oscar-wilde-und-poe]] |
-| 2026 | Oscar Wilde – Die ungelösten Fälle des Mycroft Holmes | Blitz | Krimi | 4 + 1 geplant |   | [[wiki/serien/wilde-mycroft-ungeloeste]] |
-| 2026 | Die Abenteuer des Kapitän Nemo | Blitz | Abenteuer | 5 |   | [[wiki/serien/kapitaen-nemo]] |
+| 2026 | Oscar Wilde – Die ungelösten Fälle des Mycroft Holmes | Blitz | Krimi | 5 + 1 geplant |   | [[wiki/serien/wilde-mycroft-ungeloeste]] |
+| 2026 | Die Abenteuer des Kapitän Nemo | Blitz | Abenteuer | 6 |   | [[wiki/serien/kapitaen-nemo]] |
 
-*Folgenzahlen zuletzt nachgezogen am 2026-10-12 (Lint, [[wiki/queries/lint-2026-10-12|Lint 2026-10-12]]) aus `folgen_count`/`watchlist_count` der Serienseiten; Zählstand nach den Folgen-Scouts vom 06.09., 03.10. und 12.10.2026 ([raw/notes/2026-09-06_neue-folgen-scout_september-2026.md](../raw/notes/2026-09-06_neue-folgen-scout_september-2026.md), [raw/notes/2026-10-03_neue-folgen-scout_oktober-2026.md](../raw/notes/2026-10-03_neue-folgen-scout_oktober-2026.md), [raw/notes/2026-10-12_neue-folgen-scout_oktober-2026-nachtrag.md](../raw/notes/2026-10-12_neue-folgen-scout_oktober-2026-nachtrag.md)). „geplant“ = Watchlist-Seite mit `veroeffentlichungsstatus: geplant`, zählt nicht in die Folgenzahl. Vorheriger Stand 2026-08-17: [raw/Sonderermittler_Update_2026-08-17.md](../raw/Sonderermittler_Update_2026-08-17.md), [raw/notes/2026-08-17_nachrecherche-luecken-und-metadaten.md](../raw/notes/2026-08-17_nachrecherche-luecken-und-metadaten.md); Basis davor: [Fan-Übersicht](../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md) plus Serien-Ingests.
+*„Geplant“ kennzeichnet eine Watchlist-Seite. Diese Folgen zählen erst bei Erscheinen zur Folgenzahl. [Folgenabgleich vom 08.12.2026](../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md).
 
 > [!success] Keine Nummernlücken mehr
 > Die vier zuvor fehlenden Folgen (**DNAPF 51 „Der Blaue Lotus"**, **EAPAD 35 „Auf der Jagd"**, **FRANK 25 „Trügerische Hoffnung"**, **MOR 25 „Ein Hauch von Ewigkeit"**) sind mit der Nachrecherche vom 17.08.2026 geschlossen. Alle Serien sind jetzt lückenlos dokumentiert.
 
-> [!note] Watchlist — geplante Folgen (Stand 12.10.2026)
-> - [[wiki/folgen/wilde-mycroft-ungeloeste-05-kalt-wie-eis|WMU 5 „Kalt wie Eis“]] — 16.10.2026.
-> - [[wiki/folgen/phileas-fogg-53-der-verschollene-zug|DNAPF 53 „Der verschollene Zug“]] — Forentermin 16.10.2026, ohne Plattformbeleg.
-> - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-60-tiefe-reue|OWMH 60 „Tiefe Reue“]] — 30.10.2026.
-> - [[wiki/folgen/frankenstein-28-gegen-jeden-widerstand|FRANK 28 „Gegen jeden Widerstand“]] — 13.11.2026.
-> - [[wiki/folgen/irene-adler-36-die-kraft-der-illusion|IADK 36 „Die Kraft der Illusion“]] — 27.11.2026.
-> - [[wiki/folgen/sherlock-holmes-24-die-strassen-der-angst|SH 24 „Die Straßen der Angst“]] — 04.12.2026.
+> [!note] Watchlist — geplante Folgen (Stand 08.12.2026)
+> - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons|OWMH 61 „Der Fluch der Harringtons“]] — 25.12.2026.
+> - [[wiki/folgen/wilde-mycroft-ungeloeste-06-das-gespenst-von-monville|WMU 6 „Das Gespenst von Monville“]] — 01.01.2027.
+> - [[wiki/folgen/frankenstein-29-die-jahrtausendeibe|FRANK 29 „Die Jahrtausendeibe“]] — 08.01.2027.
+> - [[wiki/folgen/phileas-fogg-54-verschwoerung-in-konstantinopel|DNAPF 54 „Verschwörung in Konstantinopel“]] — 08.01.2027.
+> - [[wiki/folgen/moriarty-29-antwort-aus-dem-totenreich|MOR 29 „Antwort aus dem Totenreich“]] — 15.01.2027.
+> - [[wiki/folgen/sherlock-holmes-25-der-unsichtbare-von-brighton|SH 25 „Der Unsichtbare von Brighton“]] — 29.01.2027.
 >
-> Seit dem Zählstand vom 17.08.2026 neu erfasst (erschienen): NEM 4 (07.08.2026), TES 9 und WMU 4 (14.08.2026), OWMH 59 (04.09.2026), FRANK 27 (11.09.2026), MOR 27 (25.09.2026), IADK 35 (02.10.2026) sowie SH 23 und NEM 5 (beide 09.10.2026). Die Tabelle oben ist auf dem Stand vom 12.10.2026; maßgeblich bleiben `folgen_count` der Serienseiten und [[index|index.md]].
+> Im Zählstand vom 12.10.2026 neu erfasst (erschienen): NEM 4 (07.08.2026), TES 9 und WMU 4 (14.08.2026), OWMH 59 (04.09.2026), FRANK 27 (11.09.2026), MOR 27 (25.09.2026), IADK 35 (02.10.2026) sowie SH 23 und NEM 5 (beide 09.10.2026).
 
 ## Aktuelle Kosmos-Bewegung (Stand 2026-08-17)
 

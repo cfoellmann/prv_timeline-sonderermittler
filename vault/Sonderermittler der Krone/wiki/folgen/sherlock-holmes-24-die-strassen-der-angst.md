@@ -40,8 +40,11 @@ crossover_mit:
   - frankenstein
 spoiler_level: grob
 status: recherchiert
-veroeffentlichungsstatus: geplant
 quellen:
+  - https://www.orellfuessli.ch/shop/home/artikeldetails/A1081330775
+  - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
+  - https://www.sonderermittler-der-krone.de/serien/sherlock-holmes/folge24-die-strassen-der-angst/
+  - https://shop.holysoft.de/releases/text/
   - raw/notes/2026-09-06_neue-folgen-scout_september-2026.md
   - raw/notes/2026-09-06_neue-folgen-scout_nachfass-widersprueche.md
   - raw/maritim/2026-09-06_apple-music-itunes-api_erscheinungsdaten.md
@@ -53,23 +56,18 @@ tags:
   - sonderermittler
   - maritim
   - krimi
-  - watchlist
 ---
 
 # Sherlock Holmes – Sonderermittler der Krone – 24: Die Straßen der Angst
-
-> [!note] Watchlist — geplante Veröffentlichung
-> Angekündigt für den **04.12.2026**. Am 06.09.2026 noch nicht erschienen. Am 12.10.2026 zusätzlich durch die HolyShop-Produktseite bestätigt.
 
 > Während Holmes und Watson auf Nachricht aus Transsylvanien warten, meldet ein Klient den Diebstahl eines alten Buchs über Aderlass und Blutwäsche.
 
 ## Eckdaten
 
-- **Geplante Veröffentlichung:** 04.12.2026 (Apple Music, Deezer und HolyShop übereinstimmend).
-- **Status am 06.09.2026:** angekündigt, noch nicht veröffentlicht.
+- **Erschienen:** 04.12.2026. Der Termin ist auf der Fanseite belegt.
 - **Spielzeit:** 58 Minuten (HolyShop-Produktseite, Abruf 12.10.2026; Apple-Music-Trackssumme 58,4 min über 38 Tracks).
 - **Verlag:** Maritim.
-- **Autor:in:** noch nicht im Repo verifiziert.
+- **Autorin:** Silke Walter.
 - **Schauplatz:** Baker Street, London.
 - **EAN/UPC:** 199109387065 (Deezer).
 

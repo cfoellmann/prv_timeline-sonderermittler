@@ -6,8 +6,7 @@ genre: Krimi
 start: 2019-06-14
 status: recherchiert
 zirkel: true
-folgen_count: 36
-watchlist_count: 1
+folgen_count: 37
 quellen:
   - raw/notes/2026-10-03_neue-folgen-scout_oktober-2026.md
   - raw/maritim/2026-10-03_sonderermittler-der-krone_de_holyshop_folgen-sept-okt-2026.md
@@ -41,7 +40,7 @@ tags:
 - **Genre:** Krimi.
 - **Erstveröffentlichung der Hauptreihe:** 14.06.2019 mit [[wiki/folgen/irene-adler-01-tod-im-oberhaus|IADK 1 „Tod im Oberhaus“]].
 - **Auffälligkeit der Nummernlogik:** [[wiki/folgen/irene-adler-00-hinter-den-kulissen|IADK 0 „Hinter den Kulissen“]] erschien später als Prolog am 22.11.2019.
-- **Folgenstand:** 36 Folgen (`0` bis `35`), Stand 03.10.2026 — lückenlos erschlossen. Zusätzlich 1 Vormerkung: Folge 36 (27.11.2026).
+- **Folgenstand:** 37 erschienene Folgen. Stand 08.12.2026.
 - **Aktueller Arc (33–34):** Der Maschinenmensch **Eva** wird zum Konfliktgegenstand. Mycroft Holmes hatte vor seinem Tod ihre Verlegung veranlasst; Irene und Wu suchen das Versteck, während der Gegner in Cornwall **Menorium** jagt.
 - **Phasen-Einordnung:** frühe Ausbau-Serie der Phase 4, also des Blocks zwischen der ersten großen Maritim-Erweiterung und den späteren Blitz-Spin-offs.
 - **Bezug zum Zirkel:** direkt. Die Reihe führt mit Rasputin mindestens ein später zentrales Zirkel-Mitglied früh ein und dient im aktuellen Repo-Stand zudem als wichtige Scharnierlinie zwischen Zirkel-Plot und konkurrierenden Gegenkräften wie Moriarty.
@@ -110,7 +109,7 @@ tags:
 | 33 | [[wiki/folgen/irene-adler-33-ein-altes-problem\|Ein altes Problem]] | 12.06.2026 | direkt |
 | 34 | [[wiki/folgen/irene-adler-34-kuenstlicher-feind\|Künstlicher Feind]] | 07.08.2026 | direkt |
 | 35 | [[wiki/folgen/irene-adler-35-bilder-des-fortschritts\|Bilder des Fortschritts]] | 02.10.2026 | direkt |
-| 36 | [[wiki/folgen/irene-adler-36-die-kraft-der-illusion\|Die Kraft der Illusion]] | 27.11.2026 (geplant) | unklar |
+| 36 | [[wiki/folgen/irene-adler-36-die-kraft-der-illusion\|Die Kraft der Illusion]] | 27.11.2026 | unklar |
 
 ## Auffälligkeiten beim Datumsabgleich
 
@@ -136,6 +135,8 @@ tags:
 - **Chronologie-Spannung:** In [[wiki/folgen/oscar-wilde-und-mycroft-holmes-58-alleingang|OWMH 58]] (10.07.2026) gilt Irene Adler als verschwunden, während sie hier parallel ermittelt. Verhältnis der Stränge beim Hören klären.
 
 ## Quellen
+
+- [Folgenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 
 - [raw/Sonderermittler_Update_2026-08-17.md](../../raw/Sonderermittler_Update_2026-08-17.md) — Recherche-Update: Folgen 33 und 34.
 - [raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md](../../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md)

@@ -14,8 +14,10 @@ zirkel: unklar
 crossover_mit: []
 spoiler_level: grob
 status: recherchiert
-veroeffentlichungsstatus: geplant
 quellen:
+  - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
+  - https://www.sonderermittler-der-krone.de/serien/wilde/folge05-kalt-wie-eis/
+  - https://music.apple.com/us/album/kapitel-6/6813822592?i=6813822903
   - raw/notes/2026-10-03_neue-folgen-scout_oktober-2026.md
   - https://www.xn--hrspieltalk-rfb.de/forum/thread/31505-oscar-wilde-die-ungel%C3%B6sten-f%C3%A4lle-des-mycroft-holmes-05-kalt-wie-eis/
   - raw/notes/2026-10-12_neue-folgen-scout_oktober-2026-nachtrag.md
@@ -25,25 +27,20 @@ tags:
   - sonderermittler
   - blitz
   - krimi
-  - watchlist
 ---
 
 # Oscar Wilde – Die ungelösten Fälle des Mycroft Holmes – 5: Kalt wie Eis
-
-> [!note] Watchlist — geplante Veröffentlichung
-> Angekündigt für den **16.10.2026**. Am 12.10.2026 noch nicht erschienen und auf der offiziellen Fanseite noch nicht gelistet. Nach dem Erscheinen gegen die Folgenseite prüfen.
 
 > Eine Serie tödlicher Kutschenüberfälle in der Kleinstadt Falcon gilt als aufgeklärt — doch der Verurteilte hat eine der Taten stets bestritten.
 
 ## Eckdaten
 
-- **Geplante Veröffentlichung:** 16.10.2026 — Apple Music (collectionId 6813822873, 35 Tracks) und **Verlagsankündigung** übereinstimmend: Highscore Music (Maritim-Label) schreibt am 12.10.2026 „Am Freitag geht's los…" (Screenshot im Hörspieltalk-Sammelthread). Die Hörspieltalk-Ankündigung nennt nur „2026" und widerspricht damit nicht.
+- **Erschienen:** 16.10.2026. Die Fanseite nennt 51 Minuten; die Apple-Music-Angabe von 53 Minuten stützt die bisherige Laufzeit.
 - **Cover:** mit dem Verlagsbeitrag veröffentlicht (Kutsche, berittener Schütze, Titel und Nummer 5).
-- **Status am 12.10.2026:** angekündigt, noch nicht veröffentlicht. Deezer führt die Folge noch nicht; bei den Blitz-Reihen erschienen die Deezer-Einträge bisher erst zum Veröffentlichungstag.
 - **Spielzeit:** 53 Minuten (Ankündigung; Apple-Music-Trackssumme 53,5 min).
 - **Verlag:** Blitz Verlag (Apple Music: ℗ 2026 Blitz Verlag; der Verlagsbeitrag trägt `#blitzverlag`).
 - **Autor:in:** noch nicht im Repo verifiziert.
-- **Sprecher (Auswahl):** Oscar Wilde – Sascha Rotermund. *Rollenzuordnung abgeleitet, keine Rollenliste des Verlags:* Figur im offiziellen Klappentext bzw. in der Figurenliste der Fanseite, Stammsprecher laut Fanseiten-Figurenseite, Sprecher:in in der Besetzungsliste der Folge. Vollständige Liste ohne Rollen: Sascha Rotermund, Björn Schalla, Dirc Simpson, Tobias Schmitz, Christin Marquitan (Audible, Vorbestellseite). Klappentext laut Verlagsvorschau (Hörspieltalk-Thread 31505); eine Fanseiten-Folgenseite gab es am 12.10.2026 noch nicht.
+- **Sprecher (Auswahl):** Oscar Wilde – Sascha Rotermund. *Rollenzuordnung abgeleitet, keine Rollenliste des Verlags:* Figur im offiziellen Klappentext bzw. in der Figurenliste der Fanseite, Stammsprecher laut Fanseiten-Figurenseite, Sprecher:in in der Besetzungsliste der Folge. Vollständige Liste ohne Rollen: Sascha Rotermund, Björn Schalla, Dirc Simpson, Tobias Schmitz, Christin Marquitan (Audible, Vorbestellseite). Klappentext laut Verlagsvorschau (Hörspieltalk-Thread 31505); die Fanseiten-Folgenseite ist inzwischen verfügbar.
 - **Schauplatz:** die Kleinstadt Falcon.
 
 ## Hauptfiguren
@@ -68,7 +65,7 @@ tags:
 
 ## Theorien & offene Fragen
 
-- **Quellenlage:** Titel, Nummer und Klappentext sind dreifach belegt (Apple Music, Hörspieltalk, Verlagsbeitrag mit wortgleichem Klappentext). Der **Tagestermin** stützt sich seit dem 12.10.2026 auf Apple Music **und** die Verlagsankündigung „am Freitag". Die Spielzeit stammt aus Forenwiedergabe und Apple-Trackssumme. Nach Erscheinen gegen die offizielle Folgenseite prüfen.
+- **Quellenlage:** Titel, Nummer und Klappentext sind dreifach belegt (Apple Music, Hörspieltalk, Verlagsbeitrag mit wortgleichem Klappentext). Der **Tagestermin** stützt sich seit dem 12.10.2026 auf Apple Music **und** die Verlagsankündigung „am Freitag". Die Spielzeit stammt aus Forenwiedergabe und Apple-Trackssumme. Die Fanseite führt die Folge seit dem Erscheinen.
 - Der Ort „Falcon" ist nicht näher verortet (England, Schottland oder Übersee). Offen.
 - **Verlagskonflikt der Reihe** (am 12.10.2026 zugunsten von Blitz Verlag entschieden, siehe Serienseite): Das Forum führt die Reihe unter „Maritim"; Apple Music nennt für diese Folge ausdrücklich „Blitz Verlag", und der Ankündigungsbeitrag des Maritim-Labels Highscore Music vom 12.10.2026 trägt den Hashtag `#blitzverlag` — weitere Belege für den Vault-Stand.
 

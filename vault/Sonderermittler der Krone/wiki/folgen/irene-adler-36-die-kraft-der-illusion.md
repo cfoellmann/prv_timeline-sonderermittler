@@ -19,8 +19,11 @@ crossover_mit:
   - oscar-wilde-und-mycroft-holmes
 spoiler_level: grob
 status: recherchiert
-veroeffentlichungsstatus: geplant
 quellen:
+  - https://www.audible.de/pd/Die-Kraft-der-Illusion-Hoerbuch/B0HHRY1D3X
+  - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
+  - https://www.sonderermittler-der-krone.de/serien/irene-adler/folge36-die-kraft-der-illusion/
+  - https://shop.holysoft.de/releases/text/
   - raw/notes/2026-09-06_neue-folgen-scout_september-2026.md
   - raw/notes/2026-09-06_neue-folgen-scout_nachfass-widersprueche.md
   - raw/maritim/2026-09-06_apple-music-itunes-api_erscheinungsdaten.md
@@ -32,25 +35,18 @@ tags:
   - sonderermittler
   - maritim
   - krimi
-  - watchlist
 ---
 
 # Irene Adler – Sonderermittlerin der Krone – 36: Die Kraft der Illusion
-
-> [!note] Watchlist — geplante Veröffentlichung
-> Angekündigt für den **27.11.2026**. Am 06.09.2026 noch nicht erschienen.
->
-> Datum am 06.09.2026 gegen Apple Music und Deezer gegengeprüft, am 12.10.2026 zusätzlich durch die HolyShop-Produktseite (Ersterscheinung 27.11.2026) bestätigt.
 
 > Irene Adler erscheint nicht zum verabredeten Treffen. Wu und Wilde suchen sie.
 
 ## Eckdaten
 
-- **Geplante Veröffentlichung:** 27.11.2026 — am 06.09.2026 durch Apple Music (collectionId 6805508742) bestätigt, am 12.10.2026 durch Deezer (UPC 199109394438) und die HolyShop-Produktseite.
-- **Status am 06.09.2026:** angekündigt, noch nicht veröffentlicht.
+- **Erschienen:** 27.11.2026. Der Termin ist auf der Fanseite belegt.
 - **Spielzeit:** 58 Minuten (Vorschauangabe und HolyShop; Apple-Music-Trackssumme 57,9 min).
 - **Verlag:** Maritim.
-- **Autor:in:** noch nicht im Repo verifiziert.
+- **Autorin:** Silke Walter.
 - **Sprecher (Auswahl):** Irene Adler – Yvonne Greitzke, Mister Wu – Michael Pan, Oscar Wilde – Sascha Rotermund. *Rollenzuordnung abgeleitet, keine Rollenliste des Verlags:* Figur im Klappentext der Verlagsvorschau, Stammsprecher laut Fanseiten-Figurenseite, Sprecher:in in der Besetzungsliste der Folge. Vollständige Liste ohne Rollen: Yvonne Greitzke, Michael Pan, Sascha Rotermund, Manuel Straube, Milton Welsh, Matti Klemm, Magdalena Höfner, Tim Knauer, Wanja Gerick, Jean Coppong (Audible, Liste ggf. gekürzt; Hörspieltalk-Vorschau).
 
 ## Hauptfiguren

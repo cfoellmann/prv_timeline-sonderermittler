@@ -28,22 +28,22 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 
 ### Maritim — Hauptlinie
 
-- [[wiki/serien/phileas-fogg|Jules Verne – Die neuen Abenteuer des Phileas Fogg]] — seit 06.11.2015, Abenteuer/Fantasy, 52 Folgen; frühe Kosmos-Drehscheibe für Nemo, Robur, Frankenstein, Dracula und das erste Wilde-Crossover. Ab Folge 51 neuer Abenteuer-Block ohne Zirkel-Bezug; Folge 53 als Vormerkung (Titel durch DNB doppelt belegt, Termin Einzelquelle), Folge 54 nur dem Titel nach angekündigt.
-- [[wiki/serien/oscar-wilde-und-mycroft-holmes|Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone]] — seit 2016, Krimi, 59 Folgen + Folge 60 als Vormerkung, **Hauptserie**; nach dem Themse-Arc 57–58 folgt mit 59–60 der Echsen-/Unsterblichkeitsblock um Wildes Alleingang.
+- [[wiki/serien/phileas-fogg|Jules Verne – Die neuen Abenteuer des Phileas Fogg]] — 53 erschienene Folgen + 1 Vormerkung. Frühe Kosmos-Drehscheibe für Nemo, Robur, Frankenstein und Dracula. Seit Folge 51 neuer Abenteuerblock. Folge 54 ist vorgemerkt.
+- [[wiki/serien/oscar-wilde-und-mycroft-holmes|Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone]] — 60 erschienene Folgen + 1 Vormerkung. Hauptserie. Nach dem Echsen-/Unsterblichkeitsblock 59–60 folgt die vorgemerkte Folge 61.
 - [[wiki/serien/poe-und-dupin|Edgar Allan Poe & Auguste Dupin]] — seit 2018, Krimi, 36 Folgen + 12 Re-Release-Folgen integriert; ab Folge 35 eng an die Sonderermittler-Linien gekoppelt.
-- [[wiki/serien/irene-adler|Irene Adler – Sonderermittlerin der Krone]] — seit 14.06.2019, Krimi, 36 Folgen (`0` bis `35`) + Folge 36 als Vormerkung, lückenlos erschlossen; der Eva-/Menorium-Arc läuft von 33 bis mindestens 35.
-- [[wiki/serien/moriarty|Moriarty – Zwischen Genie und Verbrechen]] — seit 2020, Krimi, 28 Folgen (`0` bis `27`); Unsterblichkeits-Arc 25–27 führt über den Atlantik nach Cat Rock und auf die Bahamas.
+- [[wiki/serien/irene-adler|Irene Adler – Sonderermittlerin der Krone]] — 37 erschienene Folgen. Lückenlos von Folge 0 bis 36 erschlossen. Der Eva-/Menorium-Bogen läuft von Folge 33 bis mindestens 35.
+- [[wiki/serien/moriarty|Moriarty – Zwischen Genie und Verbrechen]] — 29 erschienene Folgen + 1 Vormerkung. Lückenlos von Folge 0 bis 28 erschlossen. Der jüngste Bogen führt in die Karibik. Folge 29 ist vorgemerkt.
 - [[wiki/serien/dracula|Dracula und der Zirkel der Sieben]] — 2020–2024, Horror, 16 Folgen, abgeschlossen; Antagonisten-Spin-off um den Anführer des Zirkels. Wird 2026 über FRANK 26/27 und SH 23 von aussen fortgeschrieben.
-- [[wiki/serien/frankenstein|Frankenstein und der Zirkel der Sieben]] — seit 2020, Horror, 27 Folgen + Folge 28 als Vormerkung (13.11.2026, 54 min); Tarnmantel-/Karpaten-Arc 25–28, Folgen 29 und 31–36 nur dem Titel nach angekündigt.
-- [[wiki/serien/sherlock-holmes|Sherlock Holmes – Sonderermittler der Krone]] — seit 09.12.2022, Krimi, 23 Folgen + Folge 24 (04.12.2026) als Vormerkung, plus 10 integrierte Re-Release-Folgen; Voodoo-Arc 21–22, Dracula-Rückkehr ab 23.
+- [[wiki/serien/frankenstein|Frankenstein und der Zirkel der Sieben]] — 28 erschienene Folgen + 1 Vormerkung. Tarnmantel-/Karpaten-Bogen in Folge 25–28. Folge 29 ist vorgemerkt. Zu den Folgen 31–36 liegen Titelankündigungen vor.
+- [[wiki/serien/sherlock-holmes|Sherlock Holmes – Sonderermittler der Krone]] — 24 erschienene Folgen + 1 Vormerkung. Voodoo-Bogen in Folge 21–22, Draculas Rückkehr ab Folge 23. Folge 25 ist vorgemerkt. Dazu 10 integrierte Re-Releases.
 
 ### Blitz Verlag — Spin-offs ab Ende 2024
 
 - [[wiki/serien/oscar-wilde-und-irene-adler|Oscar Wilde & Irene Adler – Sonderermittler der Krone]] — seit Ende 2024, 4-teilige Blitz-Mini-Serie; verdichtet die bereits laufende Wilde/Adler-Achse des Kosmos.
-- [[wiki/serien/tesla|Tesla]] — seit Ende 2024, Krimi, 9 Folgen, mit direktem Moriarty-/Zirkel-Anschluss.
+- [[wiki/serien/tesla|Tesla]] — 10 erschienene Folgen. Krimi mit direktem Moriarty-/Zirkel-Anschluss. Folge 10 setzt die Reise zum Dorf der Jugend fort.
 - [[wiki/serien/oscar-wilde-und-poe|Oscar Wilde & Edgar Allan Poe]] — Ende 2025/Anfang 2026, Krimi, 4 Folgen (Mini-Serie); Oscar Wilde und Edgar Allan Poe auf der Jagd nach den uralten Statuen der »Ewig Liebenden«, Zirkel ab Folge 3 direkt beteiligt; vollständig dokumentiert.
-- [[wiki/serien/wilde-mycroft-ungeloeste|Oscar Wilde – Die ungelösten Fälle des Mycroft Holmes]] — seit Januar 2026, Krimi, 4 Folgen + Folge 5 als Vormerkung (16.10.2026, Termin durch Verlagsankündigung bestätigt) + 3 angekündigte Titel; mit Folge 3 (Van Helsing, Fledermäuse) erstmals in Zirkel-Nähe, Folge 4 führt Professor Challenger ein.
-- [[wiki/serien/kapitaen-nemo|Die Abenteuer des Kapitän Nemo]] — seit 13.02.2026, Abenteuer, 5 Folgen; nach dem Insel-Zweiteiler bilden die Folgen 3–4 einen Franklin-/Eismeer-Block — die Folgen 3–5 listen Oscar Wilde. Keine weitere Folge angekündigt.
+- [[wiki/serien/wilde-mycroft-ungeloeste|Oscar Wilde – Die ungelösten Fälle des Mycroft Holmes]] — 5 erschienene Folgen + 1 Vormerkung. Folge 4 führt Professor Challenger ein. Folge 6 ist vorgemerkt, Folge 7 und 8 sind dem Titel nach angekündigt.
+- [[wiki/serien/kapitaen-nemo|Die Abenteuer des Kapitän Nemo]] — 6 erschienene Folgen. Auf den Franklin-/Eismeer-Bogen folgen Kopfgeld und Insel der Toten. Folge 6 ist seit November auf CD erschienen.
 
 ### Weiterleitungen (Re-Releases — jetzt Sub-Sektionen ihrer Hauptserie)
 
@@ -106,7 +106,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/phileas-fogg-50-goetterdaemmerung|DNAPF 50 — Götterdämmerung]] (27.02.2026) — Die Kristalljagd endet in Indien in einem überlangen Finale.
 - [[wiki/folgen/phileas-fogg-51-der-blaue-lotus|DNAPF 51 — Der Blaue Lotus]] (01.05.2026) — Ein Brief holt den nach einem Trauerfall isolierten Fogg nach Hongkong.
 - [[wiki/folgen/phileas-fogg-52-im-tal-der-inkas|DNAPF 52 — Im Tal der Inkas]] (26.06.2026) — Ein Hilferuf führt Fogg mit der Archäologin Elena Vargas in die peruanischen Anden zur Suche nach Paititi.
-- [[wiki/folgen/phileas-fogg-53-der-verschollene-zug|DNAPF 53 — Der verschollene Zug]] (16.10.2026, geplant) — Ein Luxuszug verschwindet zwischen Paris und Istanbul, Passepartout an Bord; die Spur führt in die Karpaten. Watchlist; Titel doppelt belegt (Forum, DNB), Termin Einzelquelle.
+- [[wiki/folgen/phileas-fogg-53-der-verschollene-zug|DNAPF 53 — Der verschollene Zug]] (06.11.2026) — Ein Luxuszug verschwindet zwischen Paris und Istanbul, Passepartout an Bord; die Spur führt in die Karpaten.
+- [[wiki/folgen/phileas-fogg-54-verschwoerung-in-konstantinopel|DNAPF 54 — Verschwörung in Konstantinopel]] (08.01.2027, geplant) — Phileas Fogg reist mit Passepartout und der Reporterin Eleanor March nach Konstantinopel.
 
 ### Irene Adler
 
@@ -146,7 +147,7 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/irene-adler-33-ein-altes-problem|IADK 33 — Ein altes Problem]] (12.06.2026) — Der Mord an einem Eingeweihten bringt den Maschinenmenschen Eva zurück ins Spiel; Irene sucht sein Versteck vor dem Zirkel.
 - [[wiki/folgen/irene-adler-34-kuenstlicher-feind|IADK 34 — Künstlicher Feind]] (07.08.2026) — Der Täter jagt in Cornwall Menorium, um aus Eva den perfekten künstlichen Menschen zu machen.
 - [[wiki/folgen/irene-adler-35-bilder-des-fortschritts|IADK 35 — Bilder des Fortschritts]] (02.10.2026) — Robur und Killjoy entkommen mit dem letzten Menorium; Adler und Wu hetzen nach London zurück.
-- [[wiki/folgen/irene-adler-36-die-kraft-der-illusion|IADK 36 — Die Kraft der Illusion]] (27.11.2026, geplant) — Irene Adler erscheint nicht zum Treffen; Wu und Oscar Wilde suchen sie. Watchlist.
+- [[wiki/folgen/irene-adler-36-die-kraft-der-illusion|IADK 36 — Die Kraft der Illusion]] (27.11.2026) — Irene Adler erscheint nicht zum Treffen; Wu und Oscar Wilde suchen sie.
 
 ### Sherlock Holmes
 
@@ -173,7 +174,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/sherlock-holmes-21-eine-studie-in-blutrot|SH 21 — Eine Studie in Blutrot]] (19.06.2026) — Ein Ritualmord verbindet Holmes über Bastien Lavache direkt mit dem Tesla-Strang.
 - [[wiki/folgen/sherlock-holmes-22-der-zweite-blutfleck|SH 22 — Der zweite Blutfleck]] (14.08.2026) — Holmes, Watson und Lavache sind Gefangene der Voodoo-Gemeinde und erfahren Neues über ihren eigenen Fall.
 - [[wiki/folgen/sherlock-holmes-23-der-wiedergaenger-von-soho|SH 23 — Der Wiedergänger von Soho]] (09.10.2026) — Pater Allison wird von einem Wiedergänger angegriffen; alles deutet auf Draculas Befreiung. Van Helsing und Harker an Holmes' Seite.
-- [[wiki/folgen/sherlock-holmes-24-die-strassen-der-angst|SH 24 — Die Straßen der Angst]] (04.12.2026, geplant) — Holmes und Watson warten auf Nachricht aus Transsylvanien, während ein Buch über Aderlass gestohlen wird. 58 min. Watchlist.
+- [[wiki/folgen/sherlock-holmes-24-die-strassen-der-angst|SH 24 — Die Straßen der Angst]] (04.12.2026) — Holmes und Watson warten auf Nachricht aus Transsylvanien, während ein Buch über Aderlass gestohlen wird. 58 min.
+- [[wiki/folgen/sherlock-holmes-25-der-unsichtbare-von-brighton|SH-S 25 — Der Unsichtbare von Brighton]] (29.01.2027, geplant) — Eine Einbruchserie hält das Seebad Brighton in Atem.
 
 ### Oscar Wilde – Die ungelösten Fälle des Mycroft Holmes
 
@@ -181,7 +183,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/wilde-mycroft-ungeloeste-02-die-todesblume|WMU 2 — Die Todesblume]] (10.04.2026) — Wilde prüft einen alten Todesfall aus Mycrofts Akten neu; Irene Adler ist als Figur gelistet.
 - [[wiki/folgen/wilde-mycroft-ungeloeste-03-das-fledermausamulett|WMU 3 — Das Fledermausamulett]] (19.06.2026) — Eine blutleere Leiche bei Glastonbury und Fledermäuse führen Wilde und Van Helsing in den Vampir-Komplex.
 - [[wiki/folgen/wilde-mycroft-ungeloeste-04-das-buch-des-grauens|WMU 4 — Das Buch des Grauens]] (14.08.2026) — Eine Karte aus den Fallakten weist zum „Buch des Grauens"; Wilde ermittelt mit [[wiki/figuren/professor-challenger|Professor Challenger]].
-- [[wiki/folgen/wilde-mycroft-ungeloeste-05-kalt-wie-eis|WMU 5 — Kalt wie Eis]] (16.10.2026, geplant) — Wilde rollt eine Serie tödlicher Kutschenüberfälle in der Kleinstadt Falcon neu auf. Watchlist; Termin durch Apple Music und Verlagsankündigung belegt.
+- [[wiki/folgen/wilde-mycroft-ungeloeste-05-kalt-wie-eis|WMU 5 — Kalt wie Eis]] (16.10.2026) — Wilde rollt eine Serie tödlicher Kutschenüberfälle in der Kleinstadt Falcon neu auf.
+- [[wiki/folgen/wilde-mycroft-ungeloeste-06-das-gespenst-von-monville|WMU 6 — Das Gespenst von Monville]] (01.01.2027, geplant) — Im Archiv stößt Oscar Wilde auf Berichte über einen Spuk in einem französischen Schloss.
 
 ### Die Abenteuer des Kapitän Nemo
 
@@ -190,6 +193,7 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/kapitaen-nemo-03-verschollen-im-eis|NEM 3 — Verschollen im Eis]] (12.06.2026) — Die Nautilus nimmt Schiffbrüchige auf und sucht im Eismeer die verschollenen Schiffe der Franklin-Expedition.
 - [[wiki/folgen/kapitaen-nemo-04-die-ueberlebenden-der-erebus|NEM 4 — Die Überlebenden der Erebus]] (07.08.2026) — Im Packeis stößt die Nautilus auf das Wrack der HMS Erebus — und Nemo und Dr. Adams sind dort nicht allein.
 - [[wiki/folgen/kapitaen-nemo-05-kopfgeld|NEM 5 — Kopfgeld]] (09.10.2026) — In fast jedem Hafen wird ein Anschlag auf Nemo verübt; in New York will er herausfinden, wer dahintersteckt.
+- [[wiki/folgen/kapitaen-nemo-06-insel-der-toten|NEM 6 — Insel der Toten]] (13.11.2026) — Ein ungewöhnliches Signal führt die Nautilus zu einer abgelegenen Insel im Indischen Ozean.
 
 ### Oscar Wilde & Irene Adler
 
@@ -228,6 +232,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/moriarty-25-ein-hauch-von-ewigkeit|MOR 25 — Ein Hauch von Ewigkeit]] (05.06.2026) — Der Wahrsager Edgar Cayce erzählt Moriarty von einem magischen Stein; auf der Schiffsreise nach New York sind mächtige Gegner an Bord.
 - [[wiki/folgen/moriarty-26-der-teufel-von-cat-rock|MOR 26 — Der Teufel von Cat Rock]] (31.07.2026) — Halb bewusstlos aus dem Atlantik gerettet, landet Moriarty auf der Insel Cat Rock, wo ein Mord geschieht.
 - [[wiki/folgen/moriarty-27-tiefe-wasser|MOR 27 — Tiefe Wasser]] (25.09.2026) — Eine Spur in Nassau und ein Wrack vor North Bimini bringen den untergetauchten Moriarty mit dem Erfinder Walter Blunt zusammen.
+- [[wiki/folgen/moriarty-28-dem-tod-geweiht|MOR 28 — Dem Tod geweiht]] (19.11.2026) — Moriarty verfolgt Gräfin Alexeyva und gerät in eine Falle.
+- [[wiki/folgen/moriarty-29-antwort-aus-dem-totenreich|MOR 29 — Antwort aus dem Totenreich]] (15.01.2027, geplant) — Moriarty trifft auf Professor Novak, dessen Forschung Schutz vor Krankheiten verspricht.
 
 ### Tesla
 
@@ -240,6 +246,7 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/tesla-07-ein-uraltes-raetsel|TES 7 — Ein uraltes Rätsel]] (30.01.2026) — Eine gestörte Rückreise aus Amerika läuft auf eine weitere Katastrophe zu.
 - [[wiki/folgen/tesla-08-koenig-der-luefte|TES 8 — König der Lüfte]] (27.03.2026) — Ein Diebstahl und ein geplanter Blackout bedrohen schließlich das Königshaus.
 - [[wiki/folgen/tesla-09-traumgespinst|TES 9 — Traumgespinst]] (14.08.2026) — Moriarty verwirft Teslas Flugobjekt und schickt ihn nach Italien, wo eine Familie leben soll, die nicht altert.
+- [[wiki/folgen/tesla-10-das-dorf-der-jugend|TES 10 — Das Dorf der Jugend]] (23.10.2026) — Tesla, Theodora Sachs und Aleister Crowley sind auf dem Weg in ein abgelegenes Dorf.
 
 ### Oscar Wilde & Edgar Allan Poe
 
@@ -335,7 +342,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/frankenstein-25-truegerische-hoffnung|FRANK 25 — Trügerische Hoffnung]] (22.05.2026) — Moriarty lässt Frankenstein und Lavache Tarnmäntel für alle Zirkelmitglieder entwickeln.
 - [[wiki/folgen/frankenstein-26-doppelte-tarnung|FRANK 26 — Doppelte Tarnung]] (17.07.2026) — Auf dem Weg zu Draculas Labor blockiert das Wetter die Karpaten-Reise; der Zirkel nimmt ein riskantes Angebot an.
 - [[wiki/folgen/frankenstein-27-finsteres-erbe|FRANK 27 — Finsteres Erbe]] (11.09.2026) — Draculas Labor ist leergeräumt; Merlins Buch und das Kalte Blut sind verschwunden.
-- [[wiki/folgen/frankenstein-28-gegen-jeden-widerstand|FRANK 28 — Gegen jeden Widerstand]] (13.11.2026, geplant) — Die Rückreise mit Draculas Truhen gerät in Schwierigkeiten, während Robur und Killjoy bereits wissen, dass die Beute wertlos ist. 54 min. Watchlist.
+- [[wiki/folgen/frankenstein-28-gegen-jeden-widerstand|FRANK 28 — Gegen jeden Widerstand]] (13.11.2026) — Die Rückreise mit Draculas Truhen gerät in Schwierigkeiten, während Robur und Killjoy bereits wissen, dass die Beute wertlos ist. 54 min.
+- [[wiki/folgen/frankenstein-29-die-jahrtausendeibe|FRANK 29 — Die Jahrtausendeibe]] (08.01.2027, geplant) — In einem Londoner Gebrauchtwarenladen entdeckt Frankenstein die Schrift eines Alchemisten über eine seltene Eibe.
 
 ### Oscar Wilde & Mycroft Holmes
 
@@ -398,7 +406,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-57-zwietracht|OWMH 57 — Zwietracht]] (15.05.2026) — Verstümmelte Leichen in der Themse; Wilde verdächtigt Frankenstein und gerät mit Irene Adler in Konflikt.
 - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-58-alleingang|OWMH 58 — Alleingang]] (10.07.2026) — Eine weitere Themse-Leiche, ein furchtbarer Verdacht — und Irene Adler ist verschwunden.
 - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-59-die-spur-der-echse|OWMH 59 — Die Spur der Echse]] (04.09.2026) — Ein Biologieprofessor bringt Wilde auf die Spur einer jahrhundertealten Echse; er reist allein auf eine irische Insel.
-- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-60-tiefe-reue|OWMH 60 — Tiefe Reue]] (30.10.2026, geplant) — Sherlock Holmes ist zurück in London, doch Wilde bleibt verschwunden. Watchlist.
+- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-60-tiefe-reue|OWMH 60 — Tiefe Reue]] (30.10.2026) — Sherlock Holmes ist zurück in London, doch Wilde bleibt verschwunden.
+- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons|OWMH 61 — Der Fluch der Harringtons]] (25.12.2026, geplant) — In einer Windsor-Familie häufen sich tödliche Unfälle.
 
 ### Sherlock Holmes & Co. (Vorgänger-Reihe)
 
@@ -532,3 +541,5 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [raw/maritim/2026-09-06_apple-music-itunes-api_erscheinungsdaten.md](raw/maritim/2026-09-06_apple-music-itunes-api_erscheinungsdaten.md) — Abzug der iTunes Search API (Storefront DE) vom 06.09.2026: exakte Erscheinungsdaten, Track-Zahlen und kanonische Titelschreibweise für 356 Folgen-Alben aus 13 Reihen.
 - [raw/maritim/2026-09-06_deezer-api_erscheinungsdaten-und-upc.md](raw/maritim/2026-09-06_deezer-api_erscheinungsdaten-und-upc.md) — Abzug der Deezer-API vom 06.09.2026 als unabhängige Zweitquelle: Erscheinungsdaten plus UPC/EAN.
 - [raw/maritim/2026-09-06_apple-books-itunes-api_autorinnen.md](raw/maritim/2026-09-06_apple-books-itunes-api_autorinnen.md) — Abzug der Hörbuchsparte des Apple-Katalogs vom 06.09.2026: Autor:innen zu 221 Folgen, bisher einzige flächige Autorenquelle (Einzelquelle).
+
+- [Folgenabgleich vom 08.12.2026](raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md) — neun erschienene Folgen und sechs Vormerkungen.

@@ -6,7 +6,7 @@ genre: Abenteuer
 start: 2026-02
 status: entwurf
 zirkel: unklar
-folgen_count: 5
+folgen_count: 6
 mini_serie: true
 quellen:
   - raw/notes/2026-10-12_neue-folgen-scout_oktober-2026-nachtrag.md
@@ -36,7 +36,7 @@ tags:
 - **Verlag:** Blitz Verlag.
 - **Genre:** Abenteuer.
 - **Erstveröffentlichung:** seit Februar 2026 laut Serienübersicht.
-- **Folgenstand:** 5 Folgen (Stand 12.10.2026) — [[wiki/folgen/kapitaen-nemo-05-kopfgeld|Folge 5 „Kopfgeld“]] ist am 09.10.2026 erschienen (Fanseite, Apple Music, Deezer). Keine weitere Folge angekündigt. Die Folgen 3 und 4 bilden einen zusammenhängenden Franklin-/Eismeer-Block, nachdem die Folgen 1–2 den Insel-Block abgeschlossen hatten.
+- **Folgenstand:** 6 erschienene Folgen. Stand 08.12.2026.
 - **Format:** kleine Blitz-Spin-off-Reihe; die Serienquelle zählt Kapitän Nemo ausdrücklich zu den Mini-Serien des Kosmos.
 - **Bezug zum Zirkel:** derzeit unklar. Die Nemo-Folgen 1 bis 3 nennen den Zirkel im sichtbaren Material nicht direkt, die Figur ist im Repo aber mehrfach an kosmosrelevanten Verne-Handlungsachsen präsent — und die Folgen 3 und 4 listen Oscar Wilde mit.
 
@@ -76,6 +76,9 @@ tags:
 | 3 | [[wiki/folgen/kapitaen-nemo-03-verschollen-im-eis\|Verschollen im Eis]] | 12.06.2026 | Nautilus nimmt Schiffbrüchige auf; [[wiki/figuren/adams\|Dr. Adams]] sucht die Schiffe der Franklin-Expedition im Eismeer; 66 min; **Oscar Wilde offiziell gelistet** |
 | 4 | [[wiki/folgen/kapitaen-nemo-04-die-ueberlebenden-der-erebus\|Die Überlebenden der Erebus]] | 07.08.2026 | Wrack der HMS Erebus im Packeis; [[wiki/figuren/adams\|Dr. Adams]] ist hinter verlorenem Gold her; 65 min; Oscar Wilde erneut gelistet |
 | 5 | [[wiki/folgen/kapitaen-nemo-05-kopfgeld\|Kopfgeld]] | 09.10.2026 | Anschläge auf Nemo in fast jedem Hafen; Spur nach New York und in Nemos Vergangenheit; 63 min; Oscar Wilde besetzt (Sascha Rotermund) und offiziell gelistet |
+| 6 | [[wiki/folgen/kapitaen-nemo-06-insel-der-toten\|Insel der Toten]] | 13.11.2026 | Ein ungewöhnliches Signal führt die Nautilus zu einer abgelegenen Insel im Indischen Ozean. |
+
+Folge 6 erschien laut CD-Handel am 13.11.2026. Der Download ist für den 11.12.2026 angekündigt.
 
 ## Offene Punkte
 
@@ -88,6 +91,8 @@ tags:
 - `zirkel` bleibt vorerst auf `unklar`, solange keine Folge Nemo deutlicher an eine Zirkel-Achse bindet.
 
 ## Quellen
+
+- [Folgenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 
 - [raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md](../../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md)
 - [raw/maritim/2026-04-29_kapitaen-nemo_folgen-01-02.md](../../raw/maritim/2026-04-29_kapitaen-nemo_folgen-01-02.md) — paraphrasierte Arbeitsnotiz zu Folgen 1 bis 2.

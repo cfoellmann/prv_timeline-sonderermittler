@@ -6,7 +6,7 @@ genre: Krimi
 start: 2016-03-11
 status: recherchiert
 zirkel: true
-folgen_count: 59
+folgen_count: 60
 watchlist_count: 1
 quellen:
   - raw/notes/2026-09-06_neue-folgen-scout_september-2026.md
@@ -25,15 +25,15 @@ tags:
 
 # Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone
 
-> **Hauptserie** des Maritim-Kosmos und zentraler Zugang zum [[wiki/konzepte/zirkel-der-sieben|Zirkel der Sieben]]. Maritim, seit 11.03.2016, Stand 2026-09-06 = 59 Folgen plus eine Vormerkung.
+> **Hauptserie** des Maritim-Kosmos und zentraler Zugang zum [[wiki/konzepte/zirkel-der-sieben|Zirkel der Sieben]]. Maritim, seit 11.03.2016, 60 erschienene Folgen plus eine Vormerkung (Stand 08.12.2026).
 
 ## Übersicht
 
 - **Verlag:** Maritim
 - **Genre:** Krimi
 - **Erstveröffentlichung:** 11. März 2016 (Folgen 1 + 2 gleichzeitig)
-- **Folgenstand:** 59 (2026-09-06), lückenlos dokumentiert — plus 1 Vormerkung (Folge 60, angekündigt für den 30.10.2026).
-- **Aktueller Arc (57–58):** Themse-Mordserie mit verstümmelten Leichen. Oscar Wilde übernimmt den Fall für [[wiki/figuren/geoffrey-stafford|Inspector Stafford]], verdächtigt [[wiki/figuren/victor-frankenstein|Victor Frankenstein]] und gerät mit [[wiki/figuren/irene-adler|Irene Adler]] in Konflikt; in Folge 58 ist sie verschwunden und Wilde sucht sie mit Dr. Watson.
+- **Folgenstand:** 60 erschienene Folgen, Folge 61 vorgemerkt. Stand 08.12.2026.
+- **Themse-Bogen (57–58):** Themse-Mordserie mit verstümmelten Leichen. Oscar Wilde übernimmt den Fall für [[wiki/figuren/geoffrey-stafford|Inspector Stafford]], verdächtigt [[wiki/figuren/victor-frankenstein|Victor Frankenstein]] und gerät mit [[wiki/figuren/irene-adler|Irene Adler]] in Konflikt; in Folge 58 ist sie verschwunden und Wilde sucht sie mit Dr. Watson.
 - **Bezug zum Zirkel:** zentral — Hauptzugang zum Zirkel-Plot.
 - **Setting:** spätviktorianisches London, ca. 1895 ff.
 
@@ -109,8 +109,9 @@ Quelle: [offizielle Serien-Übersicht](../../raw/maritim/2026-04-27_owmh_serien-
 | 56 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-56-toedliche-farben\|Tödliche Farben]] | 20.03.2026 | direkt | Moriarty markiert Sonderermittler; Zirkel-Brandanschläge |
 | 57 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-57-zwietracht\|Zwietracht]] | 15.05.2026 | indirekt | Themse-Mordserie für Inspector Stafford; Wilde verdächtigt Frankenstein, Konflikt mit Irene Adler; 53 min |
 | 58 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-58-alleingang\|Alleingang]] | 10.07.2026 | indirekt | Weitere Themse-Leiche; Wilde sucht mit Dr. Watson die verschwundene Irene Adler; 52 min |
-| 59 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-59-die-spur-der-echse\|Die Spur der Echse]] | 04.09.2026 | indirekt | Wilde reist allein auf eine irische Insel zu einer angeblich jahrhundertealten Echse; Sachs und Frankenstein auf seiner Fährte; 52 min; Autorin Silke Walter; aktueller Stand |
-| 60 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-60-tiefe-reue\|Tiefe Reue]] | 30.10.2026 (geplant) | indirekt | Sherlock Holmes zurück in London; Adler und Holmes suchen Wilde vergeblich; 53 min; Watchlist |
+| 59 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-59-die-spur-der-echse\|Die Spur der Echse]] | 04.09.2026 | indirekt | Wilde reist allein auf eine irische Insel zu einer angeblich jahrhundertealten Echse; Sachs und Frankenstein auf seiner Fährte; 52 min; Autorin Silke Walter |
+| 60 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-60-tiefe-reue\|Tiefe Reue]] | 30.10.2026 | indirekt | Sherlock Holmes zurück in London; Adler und Holmes suchen Wilde vergeblich; 53 min |
+| 61 | [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons\|Der Fluch der Harringtons]] | 25.12.2026 (geplant) | unklar | In einer Windsor-Familie häufen sich tödliche Unfälle. |
 
 > **Datums-Notation:** Datumsangaben mit Tag stammen aus der Löchel-Chronologie. Nur-Jahresangaben sind Schätzungen aus der Veröffentlichungs-Frequenz und werden präzisiert, sobald die Folgen ingestiert werden.
 
@@ -130,6 +131,8 @@ Quelle: [offizielle Serien-Übersicht](../../raw/maritim/2026-04-27_owmh_serien-
 - Erwähnungen / Personenüberschneidungen mit allen anderen Serien des [[wiki/universum|Universums]].
 
 ## Quellen
+
+- [Folgenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 
 - [raw/Sonderermittler_Update_2026-08-17.md](../../raw/Sonderermittler_Update_2026-08-17.md) — Recherche-Update: Folgen 57 und 58.
 - [raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md](../../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md)

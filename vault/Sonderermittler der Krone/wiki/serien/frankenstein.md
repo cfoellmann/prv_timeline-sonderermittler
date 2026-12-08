@@ -6,7 +6,7 @@ genre: Horror
 start: 2020-10-09
 status: recherchiert
 zirkel: true
-folgen_count: 27
+folgen_count: 28
 watchlist_count: 1
 quellen:
   - raw/maritim/2026-10-12_sonderermittler-der-krone_de_holyshop_dnb_folgen-okt-dez-2026.md
@@ -33,7 +33,7 @@ tags:
 - **Verlag:** Maritim
 - **Genre:** Horror
 - **Erstveröffentlichung:** 09.10.2020.
-- **Folgenstand:** 27 (2026-10-03) — plus 1 Vormerkung (Folge 28, geplant 13.11.2026). Lückenlos 1–27. Weitere Folgen sind nur dem Titel nach angekündigt (siehe Folgenliste). Am 12.10.2026 unverändert; Termin und Spielzeit (54 min) von Folge 28 zusätzlich durch die HolyShop-Produktseite belegt.
+- **Folgenstand:** 28 erschienene Folgen, Folge 29 vorgemerkt. Stand 08.12.2026.
 - **⚠️ Zählfehler der Primärquelle:** Die globale Serienübersicht listet am 17.08.2026 **zwei Einträge mit der Nummer 25** („Trügerische Hoffnung" und „Doppelte Tarnung"). Die Einzel-Folgenseiten und die Handelsmetadaten belegen die korrekte Zählung: 25 = *Trügerische Hoffnung*, 26 = *Doppelte Tarnung*.
 - **Laufender Arc (25–27):** Tarnmantel-Auftrag von Moriarty → Reise in die Karpaten → Durchsuchung von Draculas leergeräumtem Labor.
 - **Bezug zum Zirkel:** zentral — Titel-Mitglied.
@@ -51,9 +51,9 @@ tags:
 
 ## Folgenliste
 
-**Stand:** 03.10.2026. Alle 27 veröffentlichten Folgen sind im Wiki dokumentiert; Folge 28 ist als Watchlist-Eintrag geführt.
+**Stand:** 08.12.2026. 28 erschienene Folgen, Folge 29 vorgemerkt.
 
-**Nur dem Titel nach angekündigt** (Hörspieltalk-Threads vom 15.07.2026, jeweils ohne Klappentext und Termin — Einzelquelle, daher keine eigenen Seiten und nicht in `watchlist_count`): 29 „Die Jahrtausendeibe“, 31 „Die Rache des Doktors“, 32 „Die Kraft der Natur“, 33 „Das Geheimnis des Präparators“, 34 „Im Bann der Unendlichkeit“, 35 „Der Herr der Schlangen“, 36 „Der Eingang zur Unterwelt“. Für **Folge 30** existiert kein Ankündigungsthread — Lücke in der Quelle, kein Beleg für eine ausgelassene Nummer.
+**Nur dem Titel nach angekündigt** (Hörspieltalk-Threads vom 15.07.2026, jeweils ohne Klappentext und Termin — Einzelquelle, daher keine eigenen Seiten und nicht in `watchlist_count`): 31 „Die Rache des Doktors“, 32 „Die Kraft der Natur“, 33 „Das Geheimnis des Präparators“, 34 „Im Bann der Unendlichkeit“, 35 „Der Herr der Schlangen“, 36 „Der Eingang zur Unterwelt“. Für **Folge 30** existiert kein Ankündigungsthread — Lücke in der Quelle, kein Beleg für eine ausgelassene Nummer.
 
 | # | Titel | Datum | Spielzeit | Zirkel | Crossover |
 |---|---|---|---|---|---|
@@ -85,6 +85,7 @@ tags:
 | 26 | [[wiki/folgen/frankenstein-26-doppelte-tarnung\|Doppelte Tarnung]] | 17.07.2026 | 52 min | direkt | Dracula |
 | 27 | [[wiki/folgen/frankenstein-27-finsteres-erbe\|Finsteres Erbe]] | 11.09.2026 | 53 min | direkt | Dracula, Moriarty |
 | 28 | [[wiki/folgen/frankenstein-28-gegen-jeden-widerstand\|Gegen jeden Widerstand]] | 13.11.2026 | 54 min | direkt | Dracula, Moriarty, Sherlock Holmes |
+| 29 | [[wiki/folgen/frankenstein-29-die-jahrtausendeibe\|Die Jahrtausendeibe]] | 08.01.2027 (geplant) | 57 min | unklar | — |
 
 **Legende:**
 - **Zirkel:** ✓ = `direkt`, — = `kein`, sonst ausgeschrieben (seit dem Zirkel-Audit vom 13.10.2026)
@@ -107,6 +108,8 @@ Die Serie zeigt mehrere zusammenhängende Handlungsbögen:
 7. **Tarnmantel-/Karpaten-Arc (Folgen 25-27):** Moriarty beauftragt Frankenstein und [[wiki/figuren/bastien-lavache|Bastien Lavache]] mit Tarnmänteln für alle Zirkelmitglieder; die Gruppe reist zu [[wiki/figuren/dracula|Draculas]] Labor und findet es leergeräumt vor.
 
 ## Quellen
+
+- [Folgenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 
 - [raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md](../../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md)
 - [raw/maritim/2026-04-30_frankenstein_folgen-01-bis-24.md](../../raw/maritim/2026-04-30_frankenstein_folgen-01-bis-24.md) — Vollständige Folgeninformationen gecrawlt von der offiziellen Website.

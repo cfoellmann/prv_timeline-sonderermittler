@@ -39,8 +39,11 @@ crossover_mit:
   - frankenstein
 spoiler_level: grob
 status: recherchiert
-veroeffentlichungsstatus: geplant
 quellen:
+  - https://www.bookbeat.com/at/book/oscar-wilde-mycroft-holmes-sonderermittler-der-krone-folge-60-tiefe-reue-ungekurzt-2059325
+  - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
+  - https://www.sonderermittler-der-krone.de/serien/wilde-und-holmes/folge60-tiefe-reue/
+  - https://www.hoerspiel-freunde.de/forum/index.php?postID=463746&thread%2F15366-oscar-wilde-mycroft-holmes-sonderermittler-der-krone%2F=
   - raw/notes/2026-09-06_neue-folgen-scout_september-2026.md
   - raw/notes/2026-09-06_neue-folgen-scout_nachfass-widersprueche.md
   - raw/maritim/2026-09-06_apple-music-itunes-api_erscheinungsdaten.md
@@ -52,26 +55,19 @@ tags:
   - sonderermittler
   - maritim
   - krimi
-  - watchlist
 ---
 
 # Oscar Wilde & Mycroft Holmes – 60: Tiefe Reue
-
-> [!note] Watchlist — geplante Veröffentlichung
-> Angekündigt für den **30.10.2026**. Am 06.09.2026 noch nicht erschienen.
->
-> Datum am 06.09.2026 gegen Apple Music und Deezer gegengeprüft, am 12.10.2026 zusätzlich durch die HolyShop-Produktseite (Ersterscheinung 30.10.2026) bestätigt.
 
 > Sherlock Holmes ist zurück in London, doch Oscar Wilde ist nirgends zu finden — er sucht weiter auf der Insel nach der Echse.
 
 ## Eckdaten
 
-- **Geplante Veröffentlichung:** 30.10.2026 (Apple Music, Deezer und HolyShop übereinstimmend).
+- **Erschienen:** 30.10.2026. Der Termin ist auf der Fanseite belegt.
 - **EAN/UPC:** 199109388680 (Deezer).
-- **Status am 06.09.2026:** angekündigt, noch nicht veröffentlicht.
 - **Spielzeit:** 53 Minuten (Vorschauangabe und HolyShop; Apple-Music-Trackssumme 53,0 min).
 - **Verlag:** Maritim.
-- **Autor:in:** noch nicht im Repo verifiziert.
+- **Autorin:** Silke Walter.
 - **Schauplatz:** London und die irische Insel aus [[wiki/folgen/oscar-wilde-und-mycroft-holmes-59-die-spur-der-echse|OWMH 59]].
 
 ## Hauptfiguren

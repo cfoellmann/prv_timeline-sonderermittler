@@ -6,7 +6,8 @@ genre: Krimi
 start: 2020-09-25
 status: recherchiert
 zirkel: true
-folgen_count: 28
+folgen_count: 29
+watchlist_count: 1
 quellen:
   - raw/notes/2026-10-03_neue-folgen-scout_oktober-2026.md
   - raw/maritim/2026-10-03_sonderermittler-der-krone_de_holyshop_folgen-sept-okt-2026.md
@@ -28,7 +29,7 @@ tags:
 
 - **Verlag:** Maritim.
 - **Erstveröffentlichung der Hauptreihe:** 25.09.2020 mit [[wiki/folgen/moriarty-01-das-raetsel-der-marie-celeste|MOR 01 „Das Rätsel der Marie Celeste“]].
-- **Folgenstand:** 28 Folgen (`0` bis `27`), Stand 03.10.2026 — lückenlos im Vault dokumentiert. Folge 27 erschien am 25.09.2026 als Download (CD bereits 28.08.2026). Eine Folge 28 ist bislang nicht angekündigt.
+- **Folgenstand:** 29 erschienene Folgen, Folge 29 vorgemerkt. Stand 08.12.2026.
 - **Datumsabweichung Folge 25 — geklärt (12.10.2026):** Die offizielle Folgenseite nennt den 06.05.2026, HolyShop (Vorankündigung und Ersterscheinung), Apple Music, Deezer, Audible und die Fanseiten-Schlagzeile vom 04.06.2026 den **05.06.2026**. Es gilt der 05.06.2026 (Tag/Monat-Dreher der Fanseite wie bei SH 23). Die bisherige Einschätzung, der Mai-Termin sei plausibler, ist damit hinfällig: Der Juni-Termin liegt genau im Acht-Wochen-Takt zwischen Folge 24 (10.04.2026) und Folge 26 (31.07.2026).
 - **Bezug zum Zirkel:** direkt bis indirekt — Moriarty intrigiert laut offiziellem Figurenprofil sowohl gegen eigene Feinde als auch gegen den [[wiki/konzepte/zirkel-der-sieben|Zirkel der Sieben]].
 - **Auffälligkeit (Stand 28.04.2026, historisch):** HolyShop kündigte Folge `25: Ein Hauch von Ewigkeit` für den 05.06.2026 an, während die offizielle Serienseite noch bei Folge `24` endete.
@@ -73,8 +74,12 @@ tags:
 | 25 | [[wiki/folgen/moriarty-25-ein-hauch-von-ewigkeit\|Ein Hauch von Ewigkeit]] | 05.06.2026 | direkt | [[wiki/serien/frankenstein\|Frankenstein und der Zirkel der Sieben]] | Der Wahrsager [[wiki/figuren/edgar-cayce\|Edgar Cayce]] erzählt Moriarty von einem magischen Stein aus einer karibischen Heilquelle. Auf der Schiffsreise nach New York sind mächtige Gegner an Bord. 68 min. |
 | 26 | [[wiki/folgen/moriarty-26-der-teufel-von-cat-rock\|Der Teufel von Cat Rock]] | 31.07.2026 | direkt | [[wiki/serien/frankenstein\|Frankenstein und der Zirkel der Sieben]] | Halb bewusstlos wird Moriarty aus dem Atlantik gerettet und auf die Insel Cat Rock gebracht, wo es zu einem Mord kommt. 64 min. |
 | 27 | [[wiki/folgen/moriarty-27-tiefe-wasser\|Tiefe Wasser]] | 25.09.2026 | direkt | [[wiki/serien/frankenstein\|Frankenstein und der Zirkel der Sieben]] | Moriarty ist untergetaucht; eine Spur in Nassau, ein Wrack vor North Bimini. 70 min. |
+| 28 | [[wiki/folgen/moriarty-28-dem-tod-geweiht\|Dem Tod geweiht]] | 19.11.2026 | unklar |   | Moriarty verfolgt Gräfin Alexeyva und gerät in eine Falle. |
+| 29 | [[wiki/folgen/moriarty-29-antwort-aus-dem-totenreich\|Antwort aus dem Totenreich]] | 15.01.2027 (geplant) | unklar |   | Moriarty trifft auf Professor Novak, dessen Forschung Schutz vor Krankheiten verspricht. |
 
 ## Quellen
+
+- [Folgenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 
 - [raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md](../../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md)
 - [raw/maritim/2026-04-28_moriarty_folgen-00-bis-24.md](../../raw/maritim/2026-04-28_moriarty_folgen-00-bis-24.md) — paraphrasierte Arbeitsnotiz zu Folgen 0 bis 24.

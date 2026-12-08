@@ -3,7 +3,9 @@ type: folge
 serie: phileas-fogg
 nummer: 53
 titel: Der verschollene Zug
-erschienen: 2026-10-16
+erschienen: 2026-11-06
+autor: Marc Freund
+spielzeit_min: 75
 verlag: Maritim
 autor: ""
 sprecher:
@@ -35,8 +37,11 @@ zirkel: unklar
 crossover_mit: []
 spoiler_level: grob
 status: entwurf
-veroeffentlichungsstatus: geplant
 quellen:
+  - https://www.thalia.de/shop/home/artikeldetails/A1082133502
+  - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
+  - https://www.sonderermittler-der-krone.de/serien/phileas-fogg/folge53-der-verschollene-zug/
+  - https://music.apple.com/us/album/die-neuen-abenteuer-des-phileas-fogg-folge-53-der-verschollene/6823558786
   - raw/notes/2026-10-03_neue-folgen-scout_oktober-2026.md
   - https://www.xn--hrspieltalk-rfb.de/forum/thread/32498-jules-verne-die-neuen-abenteuer-des-phileas-fogg-53-der-verschollene-zug/
   - raw/maritim/2026-10-12_sonderermittler-der-krone_de_holyshop_dnb_folgen-okt-dez-2026.md
@@ -45,24 +50,19 @@ tags:
   - phileas-fogg
   - maritim
   - abenteuer
-  - watchlist
 ---
 
 # Jules Verne – Die neuen Abenteuer des Phileas Fogg – 53: Der verschollene Zug
-
-> [!warning] Termin nicht belegt — Einzelquelle
-> Klappentext und Besetzung stammen allein aus einer Hörspieltalk-Ankündigung vom 17.09.2026. **Titel und Nummer sind seit dem 12.10.2026 doppelt belegt** (zusätzlich DNB-Satz der CD). Der Forentermin **16.10.2026** ist auf Christians Entscheidung übernommen, wird aber weiterhin von **keiner** Plattform gestützt: Am 12.10.2026, vier Tage vorher, führen weder Apple Music noch Deezer noch HolyShop noch die Fanseite die Folge — dort sind Maritim-Titel bis Ende Dezember 2026 vorgemerkt. Nach dem 16.10.2026 erneut prüfen.
 
 > Ein Luxuszug verschwindet zwischen Paris und Istanbul — mit Passepartout an Bord. Die Spur führt Fogg in die Karpaten.
 
 ## Eckdaten
 
-- **Geplante Veröffentlichung:** 16.10.2026 (Forenangabe, noch ohne Plattformbeleg).
-- **Status am 12.10.2026:** angekündigt, noch nicht veröffentlicht; keine Plattform, kein HolyShop-Eintrag, nicht auf der Fanseite.
+- **Erschienen:** 06.11.2026. Apple Music, Thalia und Fanseite nennen den 06.11.2026. Der frühere Forentermin 16.10.2026 findet sich auch bei Tonspur. HolyShop listet den 07.11.2026. Thalia nennt Marc Freund und 75 Minuten.
 - **CD-ISBN:** 978-3-86212-866-2 (DNB, Titelform „Jules Verne - Folge 53: Der verschollene Zug", Jahr 2026, Verlagsfirma Timm + Wilken oHG). Schließt lückenlos an Folge 51 (…864-8) und 52 (…865-5) an.
-- **Spielzeit:** noch nicht bekannt.
+- **Spielzeit:** 75 Minuten (Thalia und Fanseite).
 - **Verlag:** Maritim.
-- **Autor:in:** noch nicht im Repo verifiziert.
+- **Autor:** Marc Freund (Thalia).
 - **Sprecher (Ankündigung):** Sascha Draeger (Phileas Fogg), Marius Clarén (Passepartout), Ilona Otto (Eleanor March), Julia Fölster (Elise Caron), Gosta Liptow, Tanja Dohse, Tobias Lelle, Detlef Tams, Mathias Renneisen, Urs Remond, Robert Louis Griesbach, Wanja Gerick.
 - **Schauplatz:** Paris, die Strecke nach Istanbul, die Karpaten.
 
@@ -93,7 +93,6 @@ tags:
 ## Theorien & offene Fragen
 
 - Im Forum wird der Graf in den Karpaten als Anspielung auf [[wiki/figuren/dracula|Dracula]] gelesen; ein anderer Forenteilnehmer hält dagegen, Dracula kehre nicht zurück. **Beides Forenmeinung, nicht belegt.** Die Besetzung nennt den Grafen „Radu Milescu".
-- Der Termin 16.10.2026 ist nach den dokumentierten Erfahrungen mit Forenterminen (siehe [[wiki/queries/quellenlage-und-kanonkarte|Quellenlage & Kanonkarte]]) unsicher; dass Apple Music die Folge am 03.10. und am 12.10.2026 nicht führt, spricht zusätzlich gegen ihn. Bei allen anderen Maritim-Folgen des Herbstes 2026 stand der Apple-Eintrag Wochen vor dem Termin.
 
 ## Quellen
 

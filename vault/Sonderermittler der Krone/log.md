@@ -853,3 +853,9 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Entscheidung Christian: [[wiki/folgen/sherlock-holmes-08-die-sieben-leben-des-carter-roth|SH 8]] `direkt` → `indirekt` nach dem [[wiki/serien/phileas-fogg#Zirkel-Maßstab|Zirkel-Maßstab]] (Zirkel nur als Interessent im Klappentext, laut Höreindruck niemand aus dem Zirkel-Umfeld); revidiert [[wiki/queries/lint-2026-10-12|Lint 2026-10-12, Nachtrag 7]], Entscheidung 3/5, und schließt Nachtrag 10, Z5 Punkt 1.
 - Geändert: Frontmatter `zirkel`, Abschnitt „Bezug zum Zirkel der Sieben“ und Callout der Folgenseite; `app/data/folgen.json` (nur `zirkel`); Zirkel-Spalte der Serientabelle [[wiki/serien/sherlock-holmes|Sherlock Holmes]]; Lint (Z5 Punkt 1, Nachtrag 7 Entscheidung 3/5, Hinweis „Zurückgesetzt“); Hinweise „SH 8 bleibt `direkt`“ auf [[wiki/konzepte/zirkel-der-sieben|Zirkel der Sieben]] und in der [[wiki/queries/quellenlage-und-kanonkarte|Kanonkarte]].
 - Verteilung gesamt (320): `direkt` 173 → 172, `indirekt` 84 → 85.
+
+## [2026-12-08] ingest | Neun erschienene Folgen und sechs Vormerkungen
+
+- Erschienen: WMU 5, OWMH 60, DNAPF 53, FRANK 28, IADK 36 und SH 24 aus der Watchlist übernommen. TES 10, NEM 6 und MOR 28 neu angelegt.
+- Vorgemerkt: OWMH 61, WMU 6, DNAPF 54, FRANK 29, MOR 29 und SH 25. DNAPF 53 auf den belegten Digitaltermin 06.11.2026 korrigiert, DNAPF 54 nach dem Händlertermin 08.01.2027 eingetragen. Bei NEM 6 ist die CD bereits erschienen, der Download folgt am 11.12.2026.
+- Serienseiten, Universumsübersicht, Index und Timeline aktualisiert. Quellen und abweichende Termine stehen im [Folgenabgleich](raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md).

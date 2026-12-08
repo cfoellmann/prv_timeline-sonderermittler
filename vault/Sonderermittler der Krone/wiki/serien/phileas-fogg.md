@@ -6,7 +6,7 @@ genre: Abenteuer / Fantasy
 start: 2015-11-06
 status: recherchiert
 zirkel: true
-folgen_count: 52
+folgen_count: 53
 watchlist_count: 1
 quellen:
   - raw/notes/2026-10-12_neue-folgen-scout_oktober-2026-nachtrag.md
@@ -35,9 +35,7 @@ tags:
 - **Verlag:** Maritim.
 - **Genre:** Abenteuer / Fantasy.
 - **Erstveröffentlichung:** 06.11.2015 mit [[wiki/folgen/phileas-fogg-01-entfuehrung-auf-hoher-see|DNAPF 1 "Entführung auf hoher See"]].
-- **Folgenstand:** 52 Folgen laut Serienübersicht, unverändert am 12.10.2026 — lückenlos im Vault dokumentiert. Zusätzlich 1 Vormerkung: Folge 53.
-- **Angekündigt:** [[wiki/folgen/phileas-fogg-53-der-verschollene-zug|Folge 53 „Der verschollene Zug“]]. Seit dem 17.09.2026 liegen Klappentext und Besetzung vor (Hörspieltalk), deshalb jetzt eigene Watchlist-Seite mit `status: entwurf`. **Einzelquelle:** Der Forentermin 16.10.2026 ist übernommen, aber noch durch keine Plattform gedeckt — Apple Music, Deezer und die HolyShop-Releaseliste führen die Folge am 03.10.2026 nicht. **Stand 12.10.2026:** Die Deutsche Nationalbibliothek führt die CD („Jules Verne - Folge 53: Der verschollene Zug", ISBN 978-3-86212-866-2, 2026) — Existenz und Titel sind damit doppelt belegt. Der **Termin** bleibt Einzelquelle: Apple Music, Deezer, HolyShop und Fanseite führen die Folge vier Tage vor dem Forentermin weiterhin nicht.
-- **Nur dem Titel nach angekündigt:** 54 „Verschwörung in Konstantinopel" — Hörspieltalk-Sammelthread, Beitrag vom 31.12.2025, ohne Termin und Klappentext. **Einzelquelle**, daher keine eigene Seite und nicht in `watchlist_count`. Die im selben Beitrag genannten Titel 51–53 haben sich bestätigt.
+- **Folgenstand:** 53 erschienene Folgen, Folge 54 vorgemerkt. Stand 08.12.2026.
 - **Neuer Block ab Folge 51:** Nach dem Isais-Finale in DNAPF 50 beginnt mit `Der Blaue Lotus` (Hongkong) und `Im Tal der Inkas` (Peru) ein Abenteuer-Block ohne erkennbaren Zirkel-Bezug. Fogg lebt zu Beginn von Folge 51 nach einem Trauerfall isoliert in London.
 - **Bezug zum Zirkel:** zunächst randständig bis indirekt, später deutlich kosmosrelevant über Robur, Frankenstein, Dracula und die Zusammenarbeit mit Oscar Wilde.
 - **Repo-Stand des Folgen-Crawls:** Alle 50 Folgen liegen jetzt im Repo vor; am 29.04.2026 wurde der Bestand in drei Blöcken bis `DNAPF 50` auf offizielle Folgenseiten hochgezogen.
@@ -114,7 +112,8 @@ tags:
 | 50 | [[wiki/folgen/phileas-fogg-50-goetterdaemmerung\|Götterdämmerung]] | 27.02.2026 | kein |   | überlanges Indien-Finale um den Kristall der Isais |
 | 51 | [[wiki/folgen/phileas-fogg-51-der-blaue-lotus\|Der Blaue Lotus]] | 01.05.2026 | kein |   | Ein Brief holt den nach einem Trauerfall isolierten Fogg nach Hongkong; 73 min |
 | 52 | [[wiki/folgen/phileas-fogg-52-im-tal-der-inkas\|Im Tal der Inkas]] | 26.06.2026 | kein |   | Hilferuf von [[wiki/figuren/ethan-ramsay\|Sir Ethan Ramsay]]; Suche nach Paititi mit [[wiki/figuren/elena-vargas\|Elena Vargas]]; 68 min |
-| 53 | [[wiki/folgen/phileas-fogg-53-der-verschollene-zug\|Der verschollene Zug]] | 16.10.2026 (geplant) | unklar |   | Luxuszug *L'Ombre d'Or* verschwindet zwischen Paris und Istanbul, Passepartout an Bord; Spur in die Karpaten. Watchlist; Titel doppelt belegt (Forum, DNB), Termin Einzelquelle |
+| 53 | [[wiki/folgen/phileas-fogg-53-der-verschollene-zug\|Der verschollene Zug]] | 06.11.2026 | unklar |   | Luxuszug *L'Ombre d'Or* verschwindet zwischen Paris und Istanbul, Passepartout an Bord; Spur in die Karpaten|
+| 54 | [[wiki/folgen/phileas-fogg-54-verschwoerung-in-konstantinopel\|Verschwörung in Konstantinopel]] | 08.01.2027 (geplant) | unklar |   | Phileas Fogg reist mit Passepartout und der Reporterin Eleanor March nach Konstantinopel. |
 
 ### Zirkel-Maßstab
 
@@ -148,6 +147,8 @@ Belege reichen über den Klappentext hinaus (Hörspiel-Transkript, Rezensionen, 
 - [[wiki/serien/frankenstein|Frankenstein und der Zirkel der Sieben]] — Victor Frankenstein ist bereits in DNAPF 4 kosmosrelevant.
 
 ## Quellen
+
+- [Folgenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 
 - [raw/Sonderermittler_Update_2026-08-17.md](../../raw/Sonderermittler_Update_2026-08-17.md) — Recherche-Update: Folge 52.
 - [raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md](../../raw/maritim/2026-04-27_sonderermittler-der-krone_de_serien.md)
