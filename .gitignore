@@ -19,3 +19,6 @@ __pycache__/
 
 # Temporäre Sandbox-Reste
 test_write.md
+
+# Claude – lokale Einstellungen
+/.claude/settings.local.json
