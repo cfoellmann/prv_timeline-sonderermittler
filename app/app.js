@@ -286,7 +286,7 @@
         <div class="anm">${formatCardAnm(folge)}</div>
       </div>
     `;
-    card.addEventListener('click', () => selectFolge(folge));
+    card.addEventListener('click', () => selectFolge(folge, card));
     return card;
   }
 
@@ -299,12 +299,12 @@
     return `<span style="color:var(--text-dim)">${escapeHtml(story)}</span> ${escapeHtml(erschienen)}${anm}`;
   }
 
-  function selectFolge(folge) {
+  function selectFolge(folge, card) {
     STATE.selectedFolge = folge;
     renderDetail();
     // Re-Highlight
     document.querySelectorAll('.folge-card').forEach(c => c.classList.remove('selected'));
-    event && event.currentTarget && event.currentTarget.classList && event.currentTarget.classList.add('selected');
+    if (card) card.classList.add('selected');
   }
 
   function renderDetail() {

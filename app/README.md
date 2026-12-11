@@ -29,6 +29,16 @@ Standardmäßig startet es auf Port `8033` und öffnet `http://localhost:8033/` 
 - `start-server.bat` startet `start-server.ps1` in einem eigenen Fenster (umgeht die Execution Policy). Argumente werden durchgereicht, z. B. `start-server.bat -Port 8080 -NoBrowser`.
 - `stop-server.bat` beendet den Server, der auf dem Port lauscht (Default `8033`, sonst `stop-server.bat 8080`).
 
+### Variante A3 — Shell-Skript (Linux/macOS)
+
+```bash
+cd app
+./start-server.sh          # Port 8033
+./start-server.sh 8080     # anderer Port
+```
+
+Das Skript sucht `python3` bzw. `python`, öffnet wenn möglich den Browser und startet den Server.
+
 ### Variante B — Python direkt
 
 ```powershell
@@ -58,6 +68,7 @@ app/
 ├── app.js             ← Lade-Logik, Sortierung, Filter, Rendering
 ├── start-server.ps1   ← Komfort-Start für PowerShell (Windows)
 ├── start-server.bat   ← Doppelklick-Start (ruft start-server.ps1)
+├── start-server.sh    ← Komfort-Start für Linux/macOS
 ├── stop-server.bat    ← Server auf dem Port beenden
 └── data/
     └── folgen.json    ← Single Source of Truth für die App
