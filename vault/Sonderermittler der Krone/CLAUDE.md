@@ -95,7 +95,7 @@ veroeffentlichungsstatus: geplant   # nur bei type=folge, nur für Watchlist-Ein
 folgen_count: <int>           # nur bei type=serie, erschienene Folgen (inkl. Folge 0)
 watchlist_count: <int>        # nur bei type=serie, zusätzlich geplante Folgen
 re_release_count: <int>       # nur bei type=serie, optional: Folgen der integrierten „Aus den Archiven"-Linie
-status: stub | entwurf | recherchiert | review | final
+status: stub | entwurf | recherchiert | review | final | weiterleitung   # weiterleitung nur bei type=weiterleitung
 quellen:                      # Pfade in raw/ oder URLs
   - <pfad-oder-url>
 tags:
@@ -193,7 +193,7 @@ Die Spalte „Abweichung" listet konkrete Unterschiede: neue Sprecher, geändert
 
 ## 6. Versionierung
 
-- **Keine Git-Versionierung.** Der aktuelle Stand der Dateien ist die Wahrheit.
+- **Git-Versionierung aktiv.** Das Repository wird seit 2026 wieder per Git versioniert; der aktuelle Stand der Dateien bleibt die Wahrheit.
 - **Tagesgeschäft:** jede Änderung erzeugt einen Eintrag in `log.md` (chronologisch, append-only).
 - **Strukturelle Änderungen:** zusätzlich Eintrag in `../../changelog.md` (Keep-a-Changelog-Format).
 - **Konsistenz:** wenn eine Änderung mehrere Seiten betrifft, alle in einem Rutsch anfassen, damit Index und Querverweise nicht auseinanderlaufen.
@@ -448,6 +448,7 @@ Wenn eine Folgen-Seite im Wiki angelegt oder geändert wird, **muss** der entspr
 - **`story_praezision: "unbekannt"`** ist explizit erlaubt — die App rendert solche Folgen in einer eigenen Sektion ans Ende.
 - **`zirkel: "unklar"`** ist der Default für Folgen ohne klare Recherche-Lage. Nicht mit `null` mischen.
 - **`wiki`-Pfade** sind relativ zur Repo-Wurzel und URL-encoded (`%20` für Leerzeichen).
+- **Ausnahme:** `sherlock-holmes-und-co` verweist auf `wiki/konzepte/sherlock-holmes-und-co.md`, weil die Vorgänger-Reihe als Konzept gepflegt wird; die Serienzählung wird für diesen Eintrag nicht geprüft.
 - **Optionale Felder dürfen fehlen.** `story_jahr`, `story_monat`, `story_tag`, `story_anmerkung`, `logline`, `spielzeit_min` und `anmerkung` können entweder auf `null` stehen **oder ganz weggelassen werden** — für die App ist beides gleichwertig. Pflicht sind nur `id`, `serie`, `nummer`, `titel`, `erschienen`, `story_praezision`, `zirkel`, `spoiler_level`, `wiki`.
 - **Diese Felder müssen mit dem Wiki-Frontmatter der Folgen-Seite übereinstimmen:** `titel`, `erschienen`, `nummer`, `serie`, `zirkel`, `spoiler_level`. Das Lint prüft genau diese Paare.
 

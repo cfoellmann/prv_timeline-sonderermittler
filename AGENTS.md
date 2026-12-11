@@ -44,6 +44,7 @@ prv_timeline-sonderermittler/
 - Do not introduce new schema or naming conventions silently. If the existing convention does not fit, stop and ask.
 - Do not do web research unless the user explicitly asks for it. Default to the material already stored in `raw/`.
 - Do not present speculation as fact. Mark uncertain statements clearly as assumptions or open questions.
+- Before committing, run `python tools/validate.py`. It checks frontmatter, slugs, wikilinks, `index.md` coverage, `folgen.json` and the Wiki ↔ JSON agreement. CI (`.github/workflows/validate.yml`) runs the same check on every push.
 
 ## Domain Summary
 
@@ -112,7 +113,7 @@ veroeffentlichungsstatus: geplant    # episodes only, watchlist entries
 folgen_count: <int>          # series only, released episodes (including episode 0)
 watchlist_count: <int>       # series only, additional planned episodes
 re_release_count: <int>      # series only, optional: episodes of the integrated "Aus den Archiven" line
-status: stub | entwurf | recherchiert | review | final
+status: stub | entwurf | recherchiert | review | final | weiterleitung   # weiterleitung nur bei type=weiterleitung
 quellen:
   - <pfad-oder-url>
 tags:
@@ -195,7 +196,7 @@ When the user asks a wiki/domain question:
 
 ### 3. Lint / Health Check
 
-On request, inspect for:
+First run `python tools/validate.py` for the mechanical checks (format, frontmatter, slugs, links, index coverage, Wiki ↔ JSON agreement). Then, on request, inspect the semantic issues:
 
 - stale `stub` pages
 - contradictions between pages

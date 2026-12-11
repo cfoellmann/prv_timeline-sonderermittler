@@ -115,4 +115,6 @@ app/
 - Jede neue Folge im Wiki bekommt einen Eintrag in `folgen.json` (auch ohne Story-Datum — dann mit `story_praezision: "unbekannt"`).
 - `story_anmerkung` ist der Ort für „Frühjahr 1895", „nach Folge X", „in Ägypten" — alles was die zeitliche Einordnung erklärt, aber keinen Kalender-Eintrag rechtfertigt.
 - `wiki`-Pfade verwenden URL-Encoding (`%20` für Leerzeichen) — die App baut daraus relative Links zur Wiki-Datei.
+- Ausnahme: `sherlock-holmes-und-co` verweist auf die Konzeptseite `wiki/konzepte/sherlock-holmes-und-co.md`, da die Vorgänger-Reihe als Konzept gepflegt wird.
 - Bei Schema-Änderungen `schema_version` heraufsetzen und in `vault/.../changelog.md` dokumentieren.
+- Nach jeder Änderung an `folgen.json`: `python tools/validate.py` ausführen (Konsistenzprüfung Vault ↔ JSON, Details in `tools/validate.py`).

@@ -859,3 +859,10 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Erschienen: WMU 5, OWMH 60, DNAPF 53, FRANK 28, IADK 36 und SH 24 aus der Watchlist übernommen. TES 10, NEM 6 und MOR 28 neu angelegt.
 - Vorgemerkt: OWMH 61, WMU 6, DNAPF 54, FRANK 29, MOR 29 und SH 25. DNAPF 53 auf den belegten Digitaltermin 06.11.2026 korrigiert, DNAPF 54 nach dem Händlertermin 08.01.2027 eingetragen. Bei NEM 6 ist die CD bereits erschienen, der Download folgt am 11.12.2026.
 - Serienseiten, Universumsübersicht, Index und Timeline aktualisiert. Quellen und abweichende Termine stehen im [Folgenabgleich](raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md).
+
+## [2026-12-11] meta | Validierungsskript und Repo-Aufräumen
+
+- Neu: `tools/validate.py` prüft ohne Abhängigkeiten Dateiformat (BOM/CRLF), Frontmatter-Pflichtfelder und Enum-Werte je Seitentyp, Slugs, Wikilinks inkl. Anker, Abdeckung von `index.md`, die Struktur von `app/data/folgen.json` sowie die sechs Abgleichsfelder Wiki ↔ JSON und die Serienzählung. CI unter `.github/workflows/validate.yml`; in `AGENTS.md` als Pflicht vor Commits dokumentiert.
+- Aufgeräumt: 12 Markdown-Dateien von CRLF auf LF, `tags` auf 12 Poe-&-Dupin-Folgenseiten, `quellen`/`tags` auf 4 Seiten, Frontmatter für `wiki/queries/lint-2026-04-30.md`; 4 fehlende Einträge in `index.md` ergänzt.
+- Doku korrigiert: `CLAUDE.md` §6 sagt nicht mehr „Keine Git-Versionierung“; README-Dateibaum um `AGENTS.md`, `CLAUDE.md`, `COST.md` und `tools/` ergänzt; die `serien[]`-Ausnahme `sherlock-holmes-und-co` → Konzeptseite in `CLAUDE.md` §9 und `app/README.md` dokumentiert.
+- Stand danach: `python tools/validate.py` meldet 422 Wiki-Seiten, 329 Folgen, 14 Serien und keine Befunde.

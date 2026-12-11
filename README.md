@@ -7,12 +7,18 @@ Persönliche Wissensdatenbank zum Hörspiel-Universum rund um die Maritim-Reihe 
 ```
 prv_timeline-sonderermittler/
 ├── README.md                       ← du bist hier
+├── AGENTS.md                       ← Verbindliche Projektregeln für Agenten
+├── CLAUDE.md                       ← Verweis auf AGENTS.md
+├── COST.md                         ← Token-/Kostenauswertung (Stand 2026-10)
 ├── changelog.md                    ← Manuelles Änderungslog (Keep a Changelog)
 ├── app/                            ← Interaktive Timeline-App
 │   ├── README.md                   ←   Wie starten, Schema-Beschreibung
 │   ├── index.html, styles.css, app.js
 │   ├── start-server.ps1            ←   Komfort-Start für PowerShell
 │   └── data/folgen.json            ←   Single Source of Truth für die App
+├── tools/                          ← Hilfsskripte
+│   ├── validate.py                 ←   Konsistenzprüfung Vault ↔ folgen.json
+│   └── token_usage.py              ←   Auswertung des Token-Verbrauchs (COST.md)
 └── vault/
     └── Sonderermittler der Krone/  ← Obsidian-Vault, das eigentliche Wiki
         ├── CLAUDE.md               ← Schema/Workflow für die LLM-Wartung

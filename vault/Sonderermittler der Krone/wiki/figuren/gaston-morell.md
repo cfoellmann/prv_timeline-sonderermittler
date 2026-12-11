@@ -3,6 +3,8 @@ type: weiterleitung
 titel: Gaston Morell
 ziel: wiki/figuren/gaston-morel
 status: weiterleitung
+quellen: []
+tags: []
 ---
 
 # Gaston Morell

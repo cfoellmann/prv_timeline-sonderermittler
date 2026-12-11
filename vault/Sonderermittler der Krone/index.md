@@ -14,6 +14,10 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/queries/lint-2026-09-06|Lint / Health-Check 2026-09-06]] — Vault-Gesundheitsbericht: 317 Folgen, 0 Divergenzen Wiki ↔ `folgen.json`, 0 verwaiste Seiten, alle Serienzählungen korrekt. Offen sind nur inhaltliche Punkte — allen voran die fehlenden Sprecher:innen (301 von 317) und die In-Universe-Zeitachse.
 - [[wiki/queries/lint-2026-08-17|Lint / Health-Check 2026-08-17]] — Vault-Gesundheitsbericht inkl. Abarbeitung: Umlaut-Rückkorrektur (2002 Stellen), 10 Datumsfehler in `folgen.json`, `zirkel`-Vereinheitlichung, Schema 1.1.0. Offen bleiben die zentralen Figuren-Stubs und die In-Universe-Zeitachse.
 
+- [[wiki/queries/lint-2026-05-27|Lint / Health-Check 2026-05-27]] — älterer Bericht (Archiv).
+- [[wiki/queries/lint-2026-04-30-2|Lint / Health-Check 2026-04-30 (2. Durchlauf)]] — älterer Bericht (Archiv).
+- [[wiki/queries/lint-2026-04-30|Lint / Health-Check 2026-04-30]] — ältester Bericht (Archiv).
+
 ## Konzepte
 
 - [[wiki/konzepte/charles-darwin-gesellschaft|Charles Darwin Gesellschaft]] — Vorläufer-Organisation des Zirkels, parallel weiter aktiv (Entwurf).
@@ -449,6 +453,7 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/figuren/ethan-ramsay|Sir Ethan Ramsay]] — vermisster Forscher, dessen Hilferuf DNAPF 52 auslöst.
 - [[wiki/figuren/eva|Eva]] — Maschinenmensch und Gegenstand des Eva-Arcs (IADK 33/34); Teil von Mycrofts Vermächtnis.
 - [[wiki/figuren/gaston-morel|Gaston Morel]] — Zirkel-Mitglied #7, vervollständigt den Zirkel in EAPAD 13. Bis 13.10.2026 „Gaston Morell“; der alte Slug `gaston-morell` ist eine Weiterleitung.
+- [[wiki/figuren/gaston-morell|Gaston Morell]] → siehe [[wiki/figuren/gaston-morel]] (Weiterleitung, alte Schreibweise mit Doppel-l).
 - [[wiki/figuren/geoffrey-stafford|Geoffrey Stafford]] — Inspector bei Scotland Yard, Nachfolger des ermordeten Lestrade; SHC 48, MOR 2, OWMH 57.
 - [[wiki/figuren/george-turner|George Turner]] — ermordeter Ingenieur und Eva-Eingeweihter; sein Tod eröffnet IADK 33. Vermutlich schon in IADK 5 besetzt (Dirc Simpson).
 - [[wiki/figuren/georges-lorant|Georges Lorant]] — unterbricht in EAPAD 36 die Grimoire-Suche von Poe und Dupin.
