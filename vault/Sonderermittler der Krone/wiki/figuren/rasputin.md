@@ -2,7 +2,7 @@
 type: figur
 titel: Rasputin
 sprecher: Tetje Mierendorf
-fraktion: antagonistisch
+fraktion: antagonist
 status: entwurf
 quellen:
   - raw/maritim/2026-04-30_irene-adler_folgen-00-bis-10.md

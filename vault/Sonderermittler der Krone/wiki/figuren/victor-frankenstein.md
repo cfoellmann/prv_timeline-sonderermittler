@@ -4,7 +4,7 @@ titel: Victor Frankenstein
 aliase:
   - Viktor Frankenstein
 sprecher: Dietmar Wunder
-fraktion: antagonistisch
+fraktion: antagonist
 status: entwurf
 quellen:
   - raw/reviews/2026-04-27_zauberspiegel-online_lets-talk-about.md

@@ -32,6 +32,7 @@ STATUS = {'stub', 'entwurf', 'recherchiert', 'review', 'final', 'weiterleitung'}
 ZIRKEL_FOLGE = {'direkt', 'indirekt', 'kein', 'unklar'}
 ZIRKEL_GROB = {'true', 'false', 'unklar'}
 SPOILER = {'grob', 'voll', 'stub'}
+FRAKTION = {'held', 'antagonist', 'ambivalent', 'zirkel-umfeld'}
 PRAEZISION = {'tag', 'monat', 'jahr', 'geschaetzt', 'unbekannt'}
 
 COMMON_REQUIRED = ('type', 'titel', 'status', 'tags', 'quellen')
@@ -176,6 +177,9 @@ def check_wiki_pages(pages, by_basename):
         spoiler = meta.get('spoiler_level')
         if spoiler is not None and spoiler not in SPOILER:
             err('Frontmatter', f'{page_rel}: ungültiger spoiler_level {spoiler!r}')
+        fraktion = meta.get('fraktion')
+        if fraktion is not None and fraktion not in FRAKTION:
+            err('Frontmatter', f'{page_rel}: ungültiger fraktion-Wert {fraktion!r}')
         if typ == 'folge':
             nummer = meta.get('nummer')
             if nummer is not None and not str(nummer).isdigit():

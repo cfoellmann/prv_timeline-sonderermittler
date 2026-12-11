@@ -1,7 +1,7 @@
 ---
 type: figur
 titel: Paul Hiller
-fraktion: antagonistisch
+fraktion: antagonist
 status: entwurf
 quellen:
   - raw/maritim/2026-04-28_owmh_folgen-05-bis-56.md

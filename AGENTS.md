@@ -98,7 +98,7 @@ genre: <Genre>               # series only, optional
 start: JJJJ-MM-TT            # series only, optional
 autor: <Autor:in>            # for episode/series when known
 aliase: []                   # characters only, pseudonyms
-fraktion: <...>              # characters only, optional — see caveat below
+fraktion: <...>              # characters only, optional (values below)
 seite_ermittler: <...>       # characters only, optional — see caveat below
 sprecher:
   - rolle: <Rolle>
@@ -132,7 +132,7 @@ tags:
 
 `folgen_count` includes episode 0 where a series has one (Moriarty 0–26 → 27). Planned, unreleased episodes count towards `watchlist_count` instead.
 
-`fraktion` (a character's alignment) and `seite_ermittler` (who they work for, e.g. `krone`, `zirkel`, `ambivalent`) are established practice on character pages but their **value lists are not normalised** — the existing data mixes `held`/`helden`/`heldin`, `antagonist`/`antagonistisch` and contains at least one typo (`held-strippen`). Do not rely on them for filtering, and do not invent new values without asking.
+`fraktion` (a character's alignment) is normalised since 2026-12-11 to `held`, `antagonist`, `ambivalent` or `zirkel-umfeld`. `seite_ermittler` (who they work for, e.g. `krone`, `zirkel`, `ambivalent`) is established practice but not hard-validated. Do not invent new values without asking.
 
 ## Content Policy
 

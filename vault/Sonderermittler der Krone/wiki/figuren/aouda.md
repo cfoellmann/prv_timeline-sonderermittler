@@ -4,7 +4,7 @@ titel: Aouda
 aliase:
   - Aouda Fogg
 sprecher: Annina Braunmiller-Jest
-fraktion: helden
+fraktion: held
 status: entwurf
 quellen:
   - raw/maritim/2026-04-29_phileas-fogg_folgen-06-07-09-13-bis-21.md

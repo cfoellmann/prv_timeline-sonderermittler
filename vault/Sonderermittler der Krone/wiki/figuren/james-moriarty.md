@@ -2,7 +2,7 @@
 type: figur
 titel: James Moriarty
 sprecher: Andreas Fröhlich
-fraktion: antagonistisch
+fraktion: antagonist
 status: entwurf
 quellen:
   - raw/maritim/2026-04-28_moriarty_folgen-00-bis-24.md

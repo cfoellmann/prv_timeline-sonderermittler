@@ -866,3 +866,9 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Aufgeräumt: 12 Markdown-Dateien von CRLF auf LF, `tags` auf 12 Poe-&-Dupin-Folgenseiten, `quellen`/`tags` auf 4 Seiten, Frontmatter für `wiki/queries/lint-2026-04-30.md`; 4 fehlende Einträge in `index.md` ergänzt.
 - Doku korrigiert: `CLAUDE.md` §6 sagt nicht mehr „Keine Git-Versionierung“; README-Dateibaum um `AGENTS.md`, `CLAUDE.md`, `COST.md` und `tools/` ergänzt; die `serien[]`-Ausnahme `sherlock-holmes-und-co` → Konzeptseite in `CLAUDE.md` §9 und `app/README.md` dokumentiert.
 - Stand danach: `python tools/validate.py` meldet 422 Wiki-Seiten, 329 Folgen, 14 Serien und keine Befunde.
+
+## [2026-12-11] wiki | fraktion-Werte normiert
+
+- Entscheidung Christian: `fraktion` auf vier Werte vereinheitlicht (`held`, `antagonist`, `ambivalent`, `zirkel-umfeld`).
+- 18 Figurenseiten migriert: `antagonistisch` → `antagonist` (11 Seiten), `helden`/`heldin`/`held-umfeld`/`held-strippen` → `held` (7 Seiten).
+- `CLAUDE.md` §3 und `AGENTS.md` dokumentieren die normierte Liste; `tools/validate.py` prüft die Werte jetzt mit.

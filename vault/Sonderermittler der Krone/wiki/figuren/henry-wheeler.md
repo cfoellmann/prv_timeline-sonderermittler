@@ -3,7 +3,7 @@ type: figur
 titel: Henry Wheeler
 sprecher: Holger Löwenberg
 seite_ermittler: krone
-fraktion: held-umfeld
+fraktion: held
 status: entwurf
 quellen:
   - raw/reviews/2026-04-27_zauberspiegel-online_chronologie-teil-1.md

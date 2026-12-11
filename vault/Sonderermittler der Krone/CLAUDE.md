@@ -80,7 +80,7 @@ genre: <Genre>                # nur bei type=serie, optional
 start: JJJJ-MM-TT             # nur bei type=serie, optional
 autor: <Autor:in>             # nur bei type=folge/serie
 aliase: []                    # nur bei type=figur, Pseudonyme
-fraktion: <s. u.>             # nur bei type=figur, optional
+fraktion: <s. u.>             # nur bei type=figur, optional (Werte unten)
 seite_ermittler: <s. u.>      # nur bei type=figur, optional
 sprecher:                     # nur bei type=folge, optional
   - rolle: <Rolle>
@@ -121,8 +121,9 @@ Bis zum 17.08.2026 wurden auf Folgen-Seiten `true`/`false` **und** die vierstufi
 - `fraktion` — Grundausrichtung der Figur im Konflikt.
 - `seite_ermittler` — für wen sie arbeitet, z. B. `krone`, `zirkel`, `ambivalent`.
 
-> [!caution] Die Wertelisten sind derzeit **nicht** normiert.
-> Im Bestand stehen für `fraktion` parallel `held`, `helden`, `heldin`, `held-umfeld`, `held-strippen`, `antagonist`, `antagonistisch`, `ambivalent` und `zirkel-umfeld` (der frühere Wert `verraeter` ist seit dem 13.10.2026 entfernt, weil er als sichtbare Property spoilert) — also Singular/Plural-Dubletten und mindestens ein Tippfehler (`held-strippen`). Solange das nicht vereinheitlicht ist, taugen die Felder nicht zum Filtern. Vereinheitlichung ist eine inhaltliche Entscheidung und steht offen (siehe Lint 2026-08-17).
+> [!note] `fraktion` ist seit dem 11.12.2026 normiert.
+> Erlaubt sind `held`, `antagonist`, `ambivalent` und `zirkel-umfeld`. Die früheren Varianten (`helden`, `heldin`, `held-umfeld`, `held-strippen`, `antagonistisch`) wurden darauf abgebildet (Entscheidung Christian). Der Wert `verraeter` ist seit dem 13.10.2026 entfernt, weil er als sichtbare Property spoilert.
+> `seite_ermittler` ist praktisch konsistent (`krone`, `zirkel`, `ambivalent`), aber nicht hart validiert.
 
 ---
 

@@ -3,7 +3,7 @@ type: figur
 titel: Irene Adler
 sprecher: Yvonne Greitzke
 seite_ermittler: krone
-fraktion: heldin
+fraktion: held
 zirkel: true
 status: entwurf
 quellen:

@@ -2,7 +2,7 @@
 type: figur
 titel: Auguste Dupin
 sprecher: Manfred Lehmann
-fraktion: helden
+fraktion: held
 status: entwurf
 quellen:
   - raw/reviews/2026-04-27_zauberspiegel-online_lets-talk-about.md

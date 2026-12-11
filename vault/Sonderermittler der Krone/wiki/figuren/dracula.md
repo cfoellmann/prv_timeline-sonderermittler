@@ -2,7 +2,7 @@
 type: figur
 titel: Dracula
 sprecher: Torsten Michaelis
-fraktion: antagonistisch
+fraktion: antagonist
 status: entwurf
 quellen:
   - raw/reviews/2026-04-27_zauberspiegel-online_lets-talk-about.md

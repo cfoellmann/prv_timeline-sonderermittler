@@ -6,7 +6,7 @@ aliase:
   - Mr. Wu
 sprecher: Michael Pan
 seite_ermittler: krone
-fraktion: held-umfeld
+fraktion: held
 zirkel: false
 status: entwurf
 quellen:

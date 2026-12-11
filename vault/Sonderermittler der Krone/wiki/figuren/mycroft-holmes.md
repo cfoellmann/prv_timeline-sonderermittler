@@ -4,7 +4,7 @@ titel: Mycroft Holmes
 aliase: []
 sprecher: Reent Reins
 seite_ermittler: krone
-fraktion: held-strippen
+fraktion: held
 zirkel: true
 status: entwurf
 quellen:

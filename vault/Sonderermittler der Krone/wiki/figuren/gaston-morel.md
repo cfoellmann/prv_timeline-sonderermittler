@@ -4,7 +4,7 @@ titel: Gaston Morel
 aliase:
   - Gaston Morell
 sprecher: Wolfgang Condrus
-fraktion: antagonistisch
+fraktion: antagonist
 status: entwurf
 quellen:
   - raw/reviews/2026-04-27_zauberspiegel-online_lets-talk-about.md
