@@ -6,6 +6,11 @@
 (() => {
   'use strict';
 
+  const {
+    parseDate, storySortKey, erschienenSortKey, compareFolgen,
+    formatStoryDate, formatErschienen, groupBy,
+  } = TimelineLogic;
+
   const STATE = {
     data: null,
     seriesById: new Map(),
@@ -51,64 +56,14 @@
 
   // ---------- Hilfsfunktionen ----------
 
-  function storySortKey(folge) {
-    // Folgen ohne Story-Datum nach hinten — Sortierschlüssel = Infinity.
-    if (folge.story_jahr == null) return Number.POSITIVE_INFINITY;
-    const j = folge.story_jahr;
-    const m = folge.story_monat ?? 6;   // unbekannter Monat → Mitte
-    const t = folge.story_tag ?? 15;    // unbekannter Tag → Mitte
-    // Tiebreaker: Folgennummer innerhalb gleicher Serie + Erscheinungsdatum
-    return j * 1e10 + m * 1e8 + t * 1e6;
-  }
-
-  function erschienenSortKey(folge) {
-    if (!folge.erschienen) return Number.POSITIVE_INFINITY;
-    const d = new Date(folge.erschienen);
-    return d.getTime();
-  }
-
-  function compareFolgen(a, b, mode) {
-    const fnA = mode === 'story' ? storySortKey(a) : erschienenSortKey(a);
-    const fnB = mode === 'story' ? storySortKey(b) : erschienenSortKey(b);
-    if (fnA !== fnB) return fnA - fnB;
-    // Fallback: Serie-id, dann Folgen-Nummer
-    if (a.serie !== b.serie) return a.serie.localeCompare(b.serie);
-    return (a.nummer || 0) - (b.nummer || 0);
-  }
-
-  function formatStoryDate(folge) {
-    if (folge.story_jahr == null) {
-      return folge.story_anmerkung ? '— (' + folge.story_anmerkung + ')' : 'Story-Datum unbekannt';
-    }
-    const j = folge.story_jahr;
-    const m = folge.story_monat;
-    const t = folge.story_tag;
-    if (folge.story_praezision === 'tag' && t && m) {
-      return `${String(t).padStart(2, '0')}.${String(m).padStart(2, '0')}.${j}`;
-    }
-    if (folge.story_praezision === 'monat' && m) {
-      const monate = ['Jan', 'Feb', 'März', 'Apr', 'Mai', 'Juni', 'Juli', 'Aug', 'Sept', 'Okt', 'Nov', 'Dez'];
-      return `${monate[m - 1]} ${j}`;
-    }
-    if (folge.story_praezision === 'geschaetzt') {
-      return `ca. ${j}`;   // abgeleitet, nicht belegt
-    }
-    return String(j);
-  }
-
-  function formatErschienen(d) {
-    if (!d) return '–';
-    const date = new Date(d);
-    return date.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' });
-  }
-
   function passesFilter(folge) {
-    if (!STATE.serienAktiv.has(folge.serie)) return false;
-    const z = folge.zirkel || 'unklar';
-    if (!STATE.zirkelAktiv.has(z)) return false;
-    if (!STATE.showStubs && (folge.spoiler_level === 'stub' || folge.status === 'stub')) return false;
-    if (STATE.sort === 'story' && !STATE.showUnknown && folge.story_jahr == null) return false;
-    return true;
+    return TimelineLogic.passesFilter(folge, {
+      serienAktiv: STATE.serienAktiv,
+      zirkelAktiv: STATE.zirkelAktiv,
+      showStubs: STATE.showStubs,
+      showUnknown: STATE.showUnknown,
+      sort: STATE.sort,
+    });
   }
 
   // ---------- Rendering ----------
@@ -235,8 +190,8 @@
   function renderByErschienen(folgen) {
     // Nach Jahr der Veröffentlichung gruppieren
     const byYear = groupBy(folgen, f => {
-      if (!f.erschienen) return '?';
-      return new Date(f.erschienen).getFullYear();
+      const date = parseDate(f.erschienen);
+      return date ? date.getFullYear() : '?';
     });
     const years = [...byYear.keys()].sort((a, b) => {
       if (a === '?') return 1;
@@ -362,16 +317,6 @@
   }
 
   // ---------- Helpers ----------
-
-  function groupBy(arr, keyFn) {
-    const map = new Map();
-    for (const item of arr) {
-      const k = keyFn(item);
-      if (!map.has(k)) map.set(k, []);
-      map.get(k).push(item);
-    }
-    return map;
-  }
 
   function escapeHtml(s) {
     if (s == null) return '';

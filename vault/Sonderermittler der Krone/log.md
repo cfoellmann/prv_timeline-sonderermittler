@@ -872,3 +872,9 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Entscheidung Christian: `fraktion` auf vier Werte vereinheitlicht (`held`, `antagonist`, `ambivalent`, `zirkel-umfeld`).
 - 18 Figurenseiten migriert: `antagonistisch` → `antagonist` (11 Seiten), `helden`/`heldin`/`held-umfeld`/`held-strippen` → `held` (7 Seiten).
 - `CLAUDE.md` §3 und `AGENTS.md` dokumentieren die normierte Liste; `tools/validate.py` prüft die Werte jetzt mit.
+
+## [2026-12-11] meta | App-Logik testbar
+
+- Sortierung, Filter und Datumsformate aus `app/app.js` nach `app/logic.js` gezogen; `app.js` behält Laden, Rendering und DOM-Verdrahtung.
+- 9 Tests mit `node --test` (`app/test/logic.test.js`) und ein zweiter CI-Job; Kalenderdaten werden lokal geparst, wodurch Zeitzonen die Anzeige nicht mehr verschieben.
+- `app/start-server.sh` ergänzt den Windows-Start; `selectFolge` nutzt kein globales `event` mehr.

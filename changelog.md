@@ -7,6 +7,7 @@ Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1.1.0
 ## [Unreleased]
 
 ### Added
+- **App-Logik testbar** (2026-12-11): Sortierung, Filter und Datumsformate aus `app/app.js` nach `app/logic.js` gezogen; 9 Node-Tests (`app/test/logic.test.js`, `node:test`, keine Abhängigkeiten) und ein zweiter CI-Job. Datumswerte werden als Kalendertage lokal geparst, dadurch verrutschen Anzeige und Jahresgruppierung nicht mehr je nach Zeitzone; `selectFolge` nutzt kein globales `event` mehr.
 - **Automatische Konsistenzprüfung** `tools/validate.py` (ohne Abhängigkeiten): Dateiformat (BOM/CRLF), Frontmatter-Pflichtfelder und Enum-Werte je Seitentyp, Slug-Konvention, Wikilinks inkl. Anker und Mehrdeutigkeiten, Abdeckung von `index.md`, Struktur von `folgen.json`, sechs Abgleichsfelder Wiki ↔ JSON, Serienzählung. Dazu CI-Workflow `.github/workflows/validate.yml` für Push und Pull Request.
 - Git-Basis für das Projekt: `.gitignore` für lokale Artefakte und `.gitattributes` zur Vereinheitlichung der Zeilenenden.
 - Initiales Repo-Setup: `README.md`, `changelog.md`.

@@ -65,7 +65,11 @@ npx --yes http-server -p 8033
 app/
 ├── index.html         ← Markup, Layout
 ├── styles.css         ← Tonalität (sepia, dunkel-warm, viktorianisch)
-├── app.js             ← Lade-Logik, Sortierung, Filter, Rendering
+├── app.js             ← Laden, Rendering, DOM-Verdrahtung
+├── logic.js           ← reine Logik: Sortierung, Filter, Datumsformate
+├── package.json       ← nur für `npm test`, keine Abhängigkeiten
+├── test/
+│   └── logic.test.js  ← Node-Tests der Logik (node:test)
 ├── start-server.ps1   ← Komfort-Start für PowerShell (Windows)
 ├── start-server.bat   ← Doppelklick-Start (ruft start-server.ps1)
 ├── start-server.sh    ← Komfort-Start für Linux/macOS
@@ -73,6 +77,17 @@ app/
 └── data/
     └── folgen.json    ← Single Source of Truth für die App
 ```
+
+## Tests
+
+Die reine Logik (Sortierung, Filter, Datumsformate) liegt in `logic.js` und ist ohne Abhängigkeiten mit Node testbar:
+
+```bash
+cd app
+node --test        # oder: npm test
+```
+
+Die Tests laufen in der CI (`.github/workflows/validate.yml`) mit.
 
 ## Daten-Pflege
 

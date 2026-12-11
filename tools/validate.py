@@ -314,14 +314,17 @@ def check_json(data, pages):
 
 def check_cross(serien, folgen, pages):
     counts = Counter(f.get('serie') for f in folgen)
+    serie_texts = {}
     for s in serien:
         wiki_path = urllib.parse.unquote(s.get('wiki') or '')
         page_rel = os.path.relpath(os.path.join(REPO, wiki_path), VAULT)[:-3] if wiki_path else None
         if not page_rel or page_rel not in pages:
             continue
-        meta = parse_frontmatter(open(pages[page_rel], encoding='utf-8-sig').read())
+        text = open(pages[page_rel], encoding='utf-8-sig').read()
+        meta = parse_frontmatter(text)
         if meta is None or meta.get('type') != 'serie':
             continue
+        serie_texts[s['id']] = (page_rel, text)
         fc, wc = meta.get('folgen_count'), meta.get('watchlist_count', 0)
         try:
             expected = int(fc) + int(wc)
@@ -331,6 +334,11 @@ def check_cross(serien, folgen, pages):
         if counts[s['id']] != expected:
             err('Abgleich', f'{page_rel}: folgen_count+watchlist_count={expected}, '
                             f'folgen.json={counts[s["id"]]}')
+
+    for f in folgen:
+        entry = serie_texts.get(f.get('serie'))
+        if entry and f'wiki/folgen/{f["id"]}' not in entry[1]:
+            err('Abgleich', f'{entry[0]}: Folge nicht verlinkt: {f["id"]}')
 
     by_id = {f['id']: f for f in folgen}
     folgen_pages = {os.path.basename(p): path for p, path in pages.items()
@@ -351,6 +359,10 @@ def check_cross(serien, folgen, pages):
                 continue
             if str(wiki_value) != str(json_value):
                 err('Abgleich', f'{fid}: {key} Wiki={wiki_value!r} JSON={json_value!r}')
+        if meta.get('spielzeit_min') is not None and f.get('spielzeit_min') is not None \
+                and str(meta['spielzeit_min']) != str(f['spielzeit_min']):
+            err('Abgleich', f'{fid}: spielzeit_min Wiki={meta["spielzeit_min"]!r} '
+                            f'JSON={f["spielzeit_min"]!r}')
 
 
 def main():

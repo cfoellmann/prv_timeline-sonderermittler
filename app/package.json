@@ -1,0 +1,8 @@
+{
+  "name": "timeline-sonderermittler-app",
+  "private": true,
+  "description": "Interaktive Timeline des Sonderermittler-der-Krone-Vaults",
+  "scripts": {
+    "test": "node --test"
+  }
+}
