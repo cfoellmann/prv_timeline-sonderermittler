@@ -72,6 +72,9 @@ def parse_frontmatter(text):
             if value == '':
                 data[key] = []
                 list_key = key
+            elif value.startswith('[') and value.endswith(']'):
+                data[key] = [item.strip() for item in value[1:-1].split(',') if item.strip()]
+                list_key = None
             else:
                 data[key] = value.strip('"').strip("'")
                 list_key = None
@@ -183,6 +186,16 @@ def check_wiki_pages(pages, by_basename):
             ziel = meta.get('ziel')
             if ziel and not resolve_link(str(ziel), pages, by_basename):
                 err('Frontmatter', f'{page_rel}: Weiterleitungsziel nicht gefunden: {ziel}')
+        quellen = meta.get('quellen', [])
+        if isinstance(quellen, str):
+            quellen = [quellen]
+        for source in quellen:
+            source = str(source).strip()
+            if not source or source.startswith(('http://', 'https://')) or ' ' in source:
+                continue
+            if not (os.path.exists(os.path.join(VAULT, source))
+                    or os.path.exists(os.path.join(REPO, source))):
+                err('Quellen', f'{page_rel}: Quelle nicht gefunden: {source}')
 
         if HISTORICAL.match(page_rel):
             continue
@@ -354,7 +367,7 @@ def main():
         for category, message in errors:
             grouped[category].append(message)
         print(f'validate.py – {len(errors)} Fehler\n')
-        for category in ('Format', 'Slug', 'Frontmatter', 'Link', 'Index', 'JSON', 'Abgleich'):
+        for category in ('Format', 'Slug', 'Frontmatter', 'Quellen', 'Link', 'Index', 'JSON', 'Abgleich'):
             if category not in grouped:
                 continue
             print(f'[{category}] {len(grouped[category])}')
