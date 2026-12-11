@@ -87,6 +87,17 @@
     return true;
   }
 
+  function matchesSearch(folge, serie, query) {
+    const q = String(query || '').trim().toLowerCase();
+    if (!q) return true;
+    const haystack = [
+      folge.titel, folge.story_anmerkung, folge.logline,
+      serie ? serie.titel : '', serie ? serie.kurz : '',
+      String(folge.nummer ?? ''),
+    ].join(' ').toLowerCase();
+    return q.split(/\s+/).every(part => haystack.includes(part));
+  }
+
   function groupBy(arr, keyFn) {
     const map = new Map();
     for (const item of arr) {
@@ -99,6 +110,6 @@
 
   return {
     parseDate, storySortKey, erschienenSortKey, compareFolgen,
-    formatStoryDate, formatErschienen, passesFilter, groupBy,
+    formatStoryDate, formatErschienen, passesFilter, matchesSearch, groupBy,
   };
 });

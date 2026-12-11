@@ -125,6 +125,21 @@ label.radio, label.check {
 }
 label.radio input, label.check input { accent-color: var(--accent); }
 
+#search {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-elev);
+  color: var(--text);
+  font: inherit;
+}
+
+#search:focus {
+  outline: 1px solid var(--accent-dim);
+  border-color: var(--accent-dim);
+}
+
 .serien-actions {
   display: flex;
   gap: 8px;

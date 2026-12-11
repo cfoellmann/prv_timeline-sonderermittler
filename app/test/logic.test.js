@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 
 const {
   parseDate, storySortKey, erschienenSortKey, compareFolgen,
-  formatStoryDate, formatErschienen, passesFilter, groupBy,
+  formatStoryDate, formatErschienen, passesFilter, matchesSearch, groupBy,
 } = require('../logic.js');
 
 test('parseDate: Kalendertage werden lokal geparst', () => {
@@ -99,6 +99,21 @@ test('passesFilter: Serie, Zirkel, Stubs und unbekanntes Story-Datum', () => {
   const ohneDatum = { ...folge, story_jahr: null };
   assert.equal(passesFilter(ohneDatum, { ...base, showUnknown: false }), false);
   assert.equal(passesFilter(ohneDatum, { ...base, showUnknown: false, sort: 'erschienen' }), true);
+});
+
+test('matchesSearch: Titel, Serie, Nummer, mehrere Begriffe', () => {
+  const folge = {
+    titel: 'Der Fluch der Harringtons', nummer: 61,
+    story_anmerkung: 'Windsor', logline: null,
+  };
+  const serie = { titel: 'Oscar Wilde & Mycroft Holmes', kurz: 'OWMH' };
+  assert.equal(matchesSearch(folge, serie, ''), true);
+  assert.equal(matchesSearch(folge, serie, '   '), true);
+  assert.equal(matchesSearch(folge, serie, 'harrington'), true);
+  assert.equal(matchesSearch(folge, serie, 'HARRINGTON'), true);
+  assert.equal(matchesSearch(folge, serie, 'owmh 61'), true);
+  assert.equal(matchesSearch(folge, serie, 'fluch windsor'), true);
+  assert.equal(matchesSearch(folge, serie, 'dracula'), false);
 });
 
 test('groupBy: gruppiert in Einfügereihenfolge', () => {

@@ -8,7 +8,7 @@
 
   const {
     parseDate, storySortKey, erschienenSortKey, compareFolgen,
-    formatStoryDate, formatErschienen, groupBy,
+    formatStoryDate, formatErschienen, matchesSearch, groupBy,
   } = TimelineLogic;
 
   const STATE = {
@@ -20,6 +20,7 @@
     zirkelAktiv: new Set(['direkt', 'indirekt', 'unklar', 'kein']),
     showUnknown: true,
     showStubs: true,
+    search: '',
   };
 
   const DOM = {
@@ -98,7 +99,9 @@
   }
 
   function renderTimeline() {
-    const folgen = STATE.data.folgen.filter(passesFilter);
+    const folgen = STATE.data.folgen
+      .filter(f => matchesSearch(f, STATE.seriesById.get(f.serie), STATE.search))
+      .filter(passesFilter);
     folgen.sort((a, b) => compareFolgen(a, b, STATE.sort));
 
     DOM.timeline.innerHTML = '';
@@ -260,6 +263,10 @@
     // Re-Highlight
     document.querySelectorAll('.folge-card').forEach(c => c.classList.remove('selected'));
     if (card) card.classList.add('selected');
+    // Deep-Link: die ausgewählte Folge steht in der URL.
+    if (location.hash !== '#' + folge.id) {
+      history.replaceState(null, '', '#' + folge.id);
+    }
   }
 
   function renderDetail() {
@@ -331,6 +338,12 @@
   // ---------- Event-Wiring ----------
 
   function wireEvents() {
+    // Suche
+    document.getElementById('search').addEventListener('input', e => {
+      STATE.search = e.target.value;
+      renderTimeline();
+    });
+
     // Sortierung
     document.querySelectorAll('input[name="sort"]').forEach(r => {
       r.addEventListener('change', e => {
@@ -380,6 +393,10 @@
       STATE.seriesById = new Map(data.serien.map(s => [s.id, s]));
       STATE.serienAktiv = new Set(data.serien.map(s => s.id));
 
+      // Deep-Link: #<folge-id> wählt die Folge beim Laden aus.
+      const fromHash = decodeURIComponent(location.hash.slice(1));
+      if (fromHash) STATE.selectedFolge = data.folgen.find(f => f.id === fromHash) || null;
+
       DOM.metaStand.textContent = 'Stand ' + data.stand;
       DOM.schemaVersion.textContent = data.schema_version;
 
@@ -387,6 +404,9 @@
       renderTimeline();
       renderDetail();
       wireEvents();
+
+      const selectedCard = document.querySelector('.folge-card.selected');
+      if (selectedCard) selectedCard.scrollIntoView({ block: 'center' });
     } catch (err) {
       console.error(err);
       showError(err.message);

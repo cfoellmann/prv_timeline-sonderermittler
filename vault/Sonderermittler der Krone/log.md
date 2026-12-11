@@ -878,3 +878,8 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Sortierung, Filter und Datumsformate aus `app/app.js` nach `app/logic.js` gezogen; `app.js` behält Laden, Rendering und DOM-Verdrahtung.
 - 9 Tests mit `node --test` (`app/test/logic.test.js`) und ein zweiter CI-Job; Kalenderdaten werden lokal geparst, wodurch Zeitzonen die Anzeige nicht mehr verschieben.
 - `app/start-server.sh` ergänzt den Windows-Start; `selectFolge` nutzt kein globales `event` mehr.
+
+## [2026-12-11] meta | App: Suche und Deep-Links
+
+- Suchfeld filtert über Titel, Serie, Kürzel, Nummer, Story-Anmerkung und Logline (mehrere Begriffe UND-verknüpft).
+- Die ausgewählte Folge wird als `#<folge-id>` in die URL geschrieben und beim Laden wieder ausgewählt; `matchesSearch` ist getestet.

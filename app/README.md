@@ -78,6 +78,11 @@ app/
     └── folgen.json    ← Single Source of Truth für die App
 ```
 
+## Bedienung
+
+- **Suche:** filtert über Titel, Serie, Kürzel, Folgennummer, Story-Anmerkung und Logline; mehrere Begriffe werden UND-verknüpft.
+- **Deep-Links:** Die ausgewählte Folge steht als `#<folge-id>` in der URL (z. B. `#moriarty-05-gefaehrliches-erbe`) und kann direkt geteilt oder neu geladen werden.
+
 ## Tests
 
 Die reine Logik (Sortierung, Filter, Datumsformate) liegt in `logic.js` und ist ohne Abhängigkeiten mit Node testbar:
