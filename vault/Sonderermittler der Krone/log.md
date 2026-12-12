@@ -883,3 +883,9 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 
 - Suchfeld filtert über Titel, Serie, Kürzel, Nummer, Story-Anmerkung und Logline (mehrere Begriffe UND-verknüpft).
 - Die ausgewählte Folge wird als `#<folge-id>` in die URL geschrieben und beim Laden wieder ausgewählt; `matchesSearch` ist getestet.
+
+## [2026-12-12] wiki | index.md gestrafft
+
+- Die Meta-Einträge stehen jetzt in `## Meta & Lint-Berichte`; Kanonkarte und sechs Lint-Berichte sind auf je eine Zeile gekürzt (der 3.900-Zeichen-Eintrag zum Lint 2026-10-12 wiederholte nur Details, die auf der Seite stehen).
+- Konventionszeile an den Bestand angepasst: Die Folgen sind nach Serien gruppiert, nicht alphabetisch; am Ende des Index stehen die Rohquellen.
+- Alle 422 Wiki-Seiten bleiben verlinkt (`tools/validate.py` grün).
