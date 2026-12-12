@@ -16,6 +16,7 @@ quellen:
   - raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md
   - https://www.orellfuessli.ch/shop/home/artikeldetails/A1082336436
   - https://www.tonspur.de/erscheinungskalender
+  - https://shop.holysoft.de/produkte/sherlock-holmes-sonderermittler-der-krone-25-der-unsichtbare-von-brighton-6333/
 tags:
   - sherlock-holmes
   - maritim
@@ -27,7 +28,7 @@ tags:
 ## Eckdaten
 
 - **Vorgemerkt für:** 29.01.2027. Orell Füssli und Tonspur nennen den 29.01.2027. Orell Füssli nennt Silke Walter und 58 Minuten.
-- **Spielzeit:** 58 Minuten.
+- **Spielzeit:** 58 Minuten (Orell Füssli). HolyShop nennt abweichend 59 Minuten (Abruf 12.12.2026) — offen, welche Angabe gilt.
 - **Autor:in:** Silke Walter.
 
 ## Hauptfiguren
@@ -48,3 +49,4 @@ Eine Einbruchserie hält das Seebad Brighton in Atem. Obwohl Zeugen in der Nähe
 - [Quellenabgleich vom 08.12.2026](../../raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md)
 - <https://www.orellfuessli.ch/shop/home/artikeldetails/A1082336436>
 - <https://www.tonspur.de/erscheinungskalender>
+- <https://shop.holysoft.de/produkte/sherlock-holmes-sonderermittler-der-krone-25-der-unsichtbare-von-brighton-6333/>

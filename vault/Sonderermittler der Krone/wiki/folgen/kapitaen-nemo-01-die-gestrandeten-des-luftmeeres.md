@@ -24,6 +24,7 @@ status: entwurf
 quellen:
   - raw/maritim/2026-04-29_kapitaen-nemo_folgen-01-02.md
   - https://www.sonderermittler-der-krone.de/serien/kapitaen-nemo/folge01-die-gestrandeten-des-luftmeeres/
+  - https://www.sonderermittler-der-krone.de/schlagzeilen/2026-12-10-die-gestrandeten-des-luftmeeres-youtube/
   - raw/maritim/2026-10-12_audible-rautemedia-dnb-hoerspieltalk_sh-drac-tes-nem-besetzung.md
   - raw/maritim/2026-10-13_dnb-rautemedia-applebooks-fanseite_autor-datum-altfaelle.md
 tags:
@@ -44,6 +45,7 @@ tags:
 - **Autor:** Anton Serkalow (DNB-CD-Satz, „Dialogbuch: Anton Serkalow“; Verlagsvorschau im Hörspieltalk, „Von: Anton Serkalow“; nachgetragen 13.10.2026).
 - **Sprecher (Auswahl):** Kapitän Nemo – K. Dieter Klebsch, Phileas Fogg – Sascha Draeger, Gillian Spilett – Sarah Alles, Maatene Huatare – Mario Klischies. Kapitän Nemo laut DNB (MARC 245 $c); übrige Rollen *abgeleitet, keine Rollenliste*: Phileas Fogg über die Fanseiten-Figurenseite, Gillian Spilett und Maatene Huatare über die Rollenliste von [[wiki/folgen/kapitaen-nemo-02-das-geheimnis-der-insel|NEM 2]] (Hörspieltalk). Alle vier Namen nennen Hörspieltalk-Thread 29988 („u. a.“) und Audible (Feld „Autor“); eine vollständige Sprecherliste ist nicht veröffentlicht.
 - **Offizielle Folgenseite:** <https://www.sonderermittler-der-krone.de/serien/kapitaen-nemo/folge01-die-gestrandeten-des-luftmeeres/>
+- **YouTube (Komplettfolge):** <https://www.youtube.com/watch?v=oYPt34GYaQw> (seit 10.12.2026, offizielle Schlagzeile der Fanseite)
 - **Cover:** <https://www.sonderermittler-der-krone.de/cover/kapitaen-nemo/cover-xl-kapitaen-nemo-1.jpg> *(noch nicht lokal abgelegt)*
 
 ## Hauptfiguren

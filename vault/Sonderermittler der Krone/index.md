@@ -550,3 +550,4 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [raw/maritim/2026-09-06_apple-books-itunes-api_autorinnen.md](raw/maritim/2026-09-06_apple-books-itunes-api_autorinnen.md) — Abzug der Hörbuchsparte des Apple-Katalogs vom 06.09.2026: Autor:innen zu 221 Folgen, bisher einzige flächige Autorenquelle (Einzelquelle).
 
 - [Folgenabgleich vom 08.12.2026](raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md) — neun erschienene Folgen und sechs Vormerkungen.
+- [Webabgleich vom 12.12.2026](raw/notes/2026-12-12_webabgleich_dezember-2026.md) — YouTube-Komplettfolge NEM 1, NEM-6-Download erschienen, HolyShop- und Hörspieltalk-Prüfung.

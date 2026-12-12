@@ -78,7 +78,7 @@ tags:
 | 5 | [[wiki/folgen/kapitaen-nemo-05-kopfgeld\|Kopfgeld]] | 09.10.2026 | Anschläge auf Nemo in fast jedem Hafen; Spur nach New York und in Nemos Vergangenheit; 63 min; Oscar Wilde besetzt (Sascha Rotermund) und offiziell gelistet |
 | 6 | [[wiki/folgen/kapitaen-nemo-06-insel-der-toten\|Insel der Toten]] | 13.11.2026 | Ein ungewöhnliches Signal führt die Nautilus zu einer abgelegenen Insel im Indischen Ozean. |
 
-Folge 6 erschien laut CD-Handel am 13.11.2026. Der Download ist für den 11.12.2026 angekündigt.
+Folge 6 erschien laut CD-Handel am 13.11.2026; der Download ist am 11.12.2026 erschienen (offizielle Schlagzeile vom 07.12.2026). Folge 1 ist seit dem 10.12.2026 als komplettes Hörspiel auf YouTube verfügbar.
 
 ## Offene Punkte
 

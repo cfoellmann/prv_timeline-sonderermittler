@@ -889,3 +889,11 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Die Meta-Einträge stehen jetzt in `## Meta & Lint-Berichte`; Kanonkarte und sechs Lint-Berichte sind auf je eine Zeile gekürzt (der 3.900-Zeichen-Eintrag zum Lint 2026-10-12 wiederholte nur Details, die auf der Seite stehen).
 - Konventionszeile an den Bestand angepasst: Die Folgen sind nach Serien gruppiert, nicht alphabetisch; am Ende des Index stehen die Rohquellen.
 - Alle 422 Wiki-Seiten bleiben verlinkt (`tools/validate.py` grün).
+
+## [2026-12-12] ingest | Webabgleich Dezember 2026
+
+- Offizielle Fanseite gegen den Stand 08.12.2026 abgeglichen: Serienübersicht, Schlagzeilen/RSS und Sitemap unverändert; keine neue Folge angekündigt.
+- Kapitän Nemo 1 „Die Gestrandeten des Luftmeeres“ ist seit 10.12.2026 komplett auf YouTube; in [[wiki/folgen/kapitaen-nemo-01-die-gestrandeten-des-luftmeeres|NEM 1]] ergänzt.
+- Kapitän Nemo 6 „Insel der Toten“: Download am 11.12.2026 erschienen; auf der [[wiki/serien/kapitaen-nemo|Serienseite]] von „angekündigt“ auf „erschienen“ gesetzt.
+- Zusätzlich HolyShop-Releaseliste und Hörspieltalk-Maritim-Board geprüft: keine neuen Ankündigungen; bei [[wiki/folgen/sherlock-holmes-25-der-unsichtbare-von-brighton|SH 25]] notiert, dass HolyShop 59 min statt 58 min (Orell Füssli) nennt.
+- Quelle: [raw/notes/2026-12-12_webabgleich_dezember-2026.md](raw/notes/2026-12-12_webabgleich_dezember-2026.md).
