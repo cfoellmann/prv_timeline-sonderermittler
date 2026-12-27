@@ -22,7 +22,7 @@ tags:
 - **Zentrale Serie:** [[wiki/serien/oscar-wilde-und-mycroft-holmes|Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone]].
 - **Zentrales Konzept:** [[wiki/konzepte/zirkel-der-sieben|Zirkel der Sieben]].
 - **Setting:** spätviktorianisches/edwardianisches London und drumherum, ca. 1895–1905.
-- **Stand der Recherche:** 2026-12-08, **13 eigenständige Serien + 2 Re-Release-Linien**, **334 Veröffentlichungen** kumuliert (312 Hauptlinien + 22 Re-Releases) plus **6 Vormerkungen** auf der Watchlist.
+- **Stand der Recherche:** 2026-12-27, **13 eigenständige Serien + 2 Re-Release-Linien**, **335 Veröffentlichungen** kumuliert (313 Hauptlinien + 22 Re-Releases) plus **6 Vormerkungen** auf der Watchlist.
 
 ## Hör-Reihenfolge
 
@@ -35,7 +35,7 @@ Sortiert nach Erstveröffentlichung. Eine Markdown-Tabelle pro Serie wird in den
 | Jahr | Serie | Verlag | Genre | Folgen* | Re-Release | Wiki |
 |---|---|---|---|---|---|---|
 | 2015 | Jules Verne – Die neuen Abenteuer des Phileas Fogg | Maritim | Abenteuer/Fantasy | 53 + 1 geplant |   | [[wiki/serien/phileas-fogg]] |
-| 2016 | Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone | Maritim | Krimi | 60 + 1 geplant |   | [[wiki/serien/oscar-wilde-und-mycroft-holmes]] |
+| 2016 | Oscar Wilde & Mycroft Holmes – Sonderermittler der Krone | Maritim | Krimi | 61 + 1 geplant |   | [[wiki/serien/oscar-wilde-und-mycroft-holmes]] |
 | 2018 | Edgar Allan Poe & Auguste Dupin | Maritim | Krimi | 36 | + 12 (2020) | [[wiki/serien/poe-und-dupin]] |
 | 2019 | Irene Adler – Sonderermittlerin der Krone | Maritim | Krimi | 37 (`0`–`36`) |   | [[wiki/serien/irene-adler]] |
 | 2020 | Moriarty – Zwischen Genie und Verbrechen | Maritim | Krimi | 29 (`0`–`28`) + 1 geplant |   | [[wiki/serien/moriarty]] |
@@ -53,13 +53,13 @@ Sortiert nach Erstveröffentlichung. Eine Markdown-Tabelle pro Serie wird in den
 > [!success] Keine Nummernlücken mehr
 > Die vier zuvor fehlenden Folgen (**DNAPF 51 „Der Blaue Lotus"**, **EAPAD 35 „Auf der Jagd"**, **FRANK 25 „Trügerische Hoffnung"**, **MOR 25 „Ein Hauch von Ewigkeit"**) sind mit der Nachrecherche vom 17.08.2026 geschlossen. Alle Serien sind jetzt lückenlos dokumentiert.
 
-> [!note] Watchlist — geplante Folgen (Stand 08.12.2026)
-> - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons|OWMH 61 „Der Fluch der Harringtons“]] — 25.12.2026.
+> [!note] Watchlist — geplante Folgen (Stand 27.12.2026)
 > - [[wiki/folgen/wilde-mycroft-ungeloeste-06-das-gespenst-von-monville|WMU 6 „Das Gespenst von Monville“]] — 01.01.2027.
 > - [[wiki/folgen/frankenstein-29-die-jahrtausendeibe|FRANK 29 „Die Jahrtausendeibe“]] — 08.01.2027.
 > - [[wiki/folgen/phileas-fogg-54-verschwoerung-in-konstantinopel|DNAPF 54 „Verschwörung in Konstantinopel“]] — 08.01.2027.
 > - [[wiki/folgen/moriarty-29-antwort-aus-dem-totenreich|MOR 29 „Antwort aus dem Totenreich“]] — 15.01.2027.
 > - [[wiki/folgen/sherlock-holmes-25-der-unsichtbare-von-brighton|SH 25 „Der Unsichtbare von Brighton“]] — 29.01.2027.
+> - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-62-gefaehrliche-naehe|OWMH 62 „Gefährliche Nähe“]] — 19.02.2027 (vorläufig).
 >
 > Im Zählstand vom 12.10.2026 neu erfasst (erschienen): NEM 4 (07.08.2026), TES 9 und WMU 4 (14.08.2026), OWMH 59 (04.09.2026), FRANK 27 (11.09.2026), MOR 27 (25.09.2026), IADK 35 (02.10.2026) sowie SH 23 und NEM 5 (beide 09.10.2026).
 

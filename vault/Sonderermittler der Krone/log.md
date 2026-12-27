@@ -897,3 +897,8 @@ Das Fandom war am 06.09.2026 nicht erreichbar (HTTP 402, auch über die MediaWik
 - Kapitän Nemo 6 „Insel der Toten“: Download am 11.12.2026 erschienen; auf der [[wiki/serien/kapitaen-nemo|Serienseite]] von „angekündigt“ auf „erschienen“ gesetzt.
 - Zusätzlich HolyShop-Releaseliste und Hörspieltalk-Maritim-Board geprüft: keine neuen Ankündigungen; bei [[wiki/folgen/sherlock-holmes-25-der-unsichtbare-von-brighton|SH 25]] notiert, dass HolyShop 59 min statt 58 min (Orell Füssli) nennt.
 - Quelle: [raw/notes/2026-12-12_webabgleich_dezember-2026.md](raw/notes/2026-12-12_webabgleich_dezember-2026.md).
+
+## [2026-12-27] ingest | Oscar Wilde & Mycroft Holmes
+
+- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons|OWMH 61]] am 25.12. erschienen, [[wiki/folgen/oscar-wilde-und-mycroft-holmes-62-gefaehrliche-naehe|OWMH 62]] für den 19.02.2027 vorgemerkt. Abweichende Termine im [Quellenabgleich](raw/notes/2026-12-27_webabgleich_dezember-2026.md) dokumentiert.
+- Serienseite, Universum, Index und Timeline aktualisiert.

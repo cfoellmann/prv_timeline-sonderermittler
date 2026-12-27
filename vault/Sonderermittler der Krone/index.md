@@ -413,7 +413,8 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-58-alleingang|OWMH 58 — Alleingang]] (10.07.2026) — Eine weitere Themse-Leiche, ein furchtbarer Verdacht — und Irene Adler ist verschwunden.
 - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-59-die-spur-der-echse|OWMH 59 — Die Spur der Echse]] (04.09.2026) — Ein Biologieprofessor bringt Wilde auf die Spur einer jahrhundertealten Echse; er reist allein auf eine irische Insel.
 - [[wiki/folgen/oscar-wilde-und-mycroft-holmes-60-tiefe-reue|OWMH 60 — Tiefe Reue]] (30.10.2026) — Sherlock Holmes ist zurück in London, doch Wilde bleibt verschwunden.
-- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons|OWMH 61 — Der Fluch der Harringtons]] (25.12.2026, geplant) — In einer Windsor-Familie häufen sich tödliche Unfälle.
+- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons|OWMH 61 — Der Fluch der Harringtons]] (25.12.2026) — In einer Windsor-Familie häufen sich tödliche Unfälle.
+- [[wiki/folgen/oscar-wilde-und-mycroft-holmes-62-gefaehrliche-naehe|OWMH 62 — Gefährliche Nähe]] (19.02.2027, geplant) — Oscar Wilde und Sherlock Holmes setzen ihre Ermittlungen im Fall Harrington fort.
 
 ### Sherlock Holmes & Co. (Vorgänger-Reihe)
 
@@ -551,3 +552,4 @@ Inhaltsverzeichnis aller Wiki-Seiten. Wird vom LLM bei jedem Ingest mitgepflegt.
 
 - [Folgenabgleich vom 08.12.2026](raw/notes/2026-12-08_neue-folgen-scout_dezember-2026.md) — neun erschienene Folgen und sechs Vormerkungen.
 - [Webabgleich vom 12.12.2026](raw/notes/2026-12-12_webabgleich_dezember-2026.md) — YouTube-Komplettfolge NEM 1, NEM-6-Download erschienen, HolyShop- und Hörspieltalk-Prüfung.
+- [Webabgleich vom 27.12.2026](raw/notes/2026-12-27_webabgleich_dezember-2026.md) — OWMH 61 erschienen, OWMH 62 angekündigt.

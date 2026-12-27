@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.1",
-  "stand": "2026-12-08",
+  "stand": "2026-12-27",
   "epoche_min_jahr": 1875,
   "epoche_max_jahr": 1905,
   "serien": [
@@ -4502,8 +4502,21 @@
       "spoiler_level": "grob",
       "spielzeit_min": 58,
       "logline": "In einer Windsor-Familie häufen sich tödliche Unfälle.",
-      "wiki": "vault/Sonderermittler%20der%20Krone/wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons.md",
-      "anmerkung": "Watchlist. HolyShop und hoerspiele.de nennen den 25.12.2026. HolyShop gibt 58 Minuten an."
+      "wiki": "vault/Sonderermittler%20der%20Krone/wiki/folgen/oscar-wilde-und-mycroft-holmes-61-der-fluch-der-harringtons.md"
+    },
+    {
+      "id": "oscar-wilde-und-mycroft-holmes-62-gefaehrliche-naehe",
+      "serie": "oscar-wilde-und-mycroft-holmes",
+      "nummer": 62,
+      "titel": "Gefährliche Nähe",
+      "erschienen": "2027-02-19",
+      "story_praezision": "unbekannt",
+      "zirkel": "unklar",
+      "spoiler_level": "grob",
+      "spielzeit_min": 55,
+      "logline": "Oscar Wilde und Sherlock Holmes setzen ihre Ermittlungen im Fall Harrington fort.",
+      "wiki": "vault/Sonderermittler%20der%20Krone/wiki/folgen/oscar-wilde-und-mycroft-holmes-62-gefaehrliche-naehe.md",
+      "anmerkung": "Watchlist. hoerspiele.de nennt den 19.02.2027, Fabely den 18.02.2027 und pop.de den 29.01.2027."
     },
     {
       "id": "tesla-09-traumgespinst",
